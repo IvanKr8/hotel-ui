@@ -1,0 +1,477 @@
+{
+  "nav": {
+    "rooms": "Rooms",
+    "meetings": "Meetings",
+    "leisure": "Leisure",
+    "location": "Location",
+    "gallery": "Gallery",
+    "jobs": "Jobs"
+  },
+  "view": "View",
+  "buttons": {
+    "bookNow": "BOOK NOW",
+    "ourRooms": "Our Rooms",
+    "bookNowBtn": "Book now"
+  },
+  "home": {
+    "subtitle": "Your retreat in Frankfurt",
+    "heroTitle": "SCHÖNE AUSSICHT",
+    "heroHotel": "HOTEL",
+    "section1Title": "Here, centuries-old wood meets modernity.",
+    "section1Highlight": "modernity",
+    "section1Text": "Quiet, central and with a view that slows you down. With us you will find the perfect combination of history, comfort and Frankfurt lifestyle.",
+    "section2Title": "Feel-good atmosphere with the flair of history.",
+    "section2Highlight": "Feel-good atmosphere",
+    "section2Text": "Old wood, high ceilings and an atmosphere that tells of craftsmanship and permanence. With us you will feel the warmth of times gone by – without sacrificing modern comfort."
+  },
+  "stats": {
+    "rooms": "INDIVIDUAL ROOMS",
+    "rating": "CUSTOMER RATING",
+    "years": "YEARS",
+    "guests": "YEARLY GUESTS"
+  },
+  "promo": {
+    "text": "Booking directly pays off. Use the promo code 'DIRECT' to get an additional 5% on all reservations"
+  },
+  "roomsSection": {
+    "rooms": [
+      {
+        "title": "Comfort Category",
+        "description": "The rooms in the comfort category offer between 17m² and 19m² with a large TV, Wi-Fi and...",
+        "linkText": "More info..."
+      },
+      {
+        "title": "Skyline Suite",
+        "extraText": "For unique occasions",
+        "description": "Unique occasions deserve a unique setting. It goes without saying that our skyline suite offers...",
+        "linkText": "More info..."
+      },
+      {
+        "title": "Business Room",
+        "extraText": "Comfortable double room equipment",
+        "description": "The rooms in the business category offer comfortable double room equipment on approx. 28 sqm...",
+        "linkText": "More info..."
+      }
+    ],
+    "button": "All Rooms & Suites"
+  },
+  "restaurant": {
+    "strengthsTitle": "OUR STRENGTHS",
+    "strengths": [
+      "Hot food all day",
+      "100 indoor seats, 80 outdoor seats",
+      "Parties & celebrations possible",
+      "Vouchers available"
+    ],
+    "hoursTitle": "OPENING HOURS",
+    "hours": [
+      "TUE-SUN: 12:00–22:00",
+      "MONDAY: CLOSED"
+    ],
+    "button": "LEARN MORE"
+  },
+  "testimonialsTitle": "WHAT OUR GUESTS SAY",
+  "testimonials": [
+    {
+      "title": "Relaxing and beautiful outdoor area!",
+      "text": "We stayed here for the weekend and found the large terrace very relaxing. The staff was very friendly, the rooms clean and the breakfast buffet rich. The hotel has a very nice outdoor area. Will gladly come back.",
+      "author": "K.B. from Berlin"
+    },
+    {
+      "title": "Comfortable & relaxing",
+      "text": "The room was really nice, the staff very friendly and the breakfast good. And of course the view is very beautiful.",
+      "author": "T.V. from Hamburg"
+    }
+  ],
+  "zimmer": {
+    "title": "ROOMS",
+    "description": "Our guests can choose between different room categories up to serviced business apartments. From our wonderful roof terrace and from many rooms you can enjoy a magnificent view of the Main valley and the Frankfurt skyline. A very special Frankfurt feeling. Our rooms are individually furnished and all have TV, shower bath, hairdryer, telephone, safe and a desk. Free Wi-Fi access is available. You sleep in box spring king size or queen size beds. Some business rooms are equipped with a kitchenette and refrigerator. We offer families rooms with connecting doors.",
+    "amenitiesTitle": "AMENITIES",
+    "amenitiesText": "All rooms have TV, shower bath, hairdryer, telephone, safe and a desk.",
+    "rooms": {
+      "comfort": {
+        "title": "COMFORT CATEGORY",
+        "description": "The Comfort Category rooms, offering 17 to 19 square meters of space, provide a pleasant 3-star ambiance with a large TV, Wi-Fi, telephone, Nespresso machine, and a bathroom with shower/WC and hairdryer. All Comfort rooms were extensively renovated in 2014 and furnished with great attention to creating a pleasant, modern room atmosphere. They are easily accessible by elevator and offer a magnificent view over the fields and meadows of the Main Valley as well as the Frankfurt skyline.",
+        "buttonText": "MORE INFO"
+      },
+      "business": {
+        "title": "BUSINESS ROOM",
+        "description": "The Business Category rooms offer comfortable double-room amenities on approximately 28 square meters. Thanks to a large desk, you can work comfortably here. The rooms feature a Nespresso machine, TV, Wi-Fi, partly LAN, telephone, a bathroom with shower, bathtub, WC, hairdryer, as well as a kitchenette including a refrigerator in some rooms. Some of the rooms can be connected to another room via an adjoining door. \nOur Business rooms are predominantly located on the lower ground floor, which is accessible via the stairwell, and offer a magnificent view over the fields and meadows of the Main Valley.",
+        "buttonText": "MORE INFO"
+      },
+      "skyline": {
+        "title": "SKYLINE SUITE",
+        "description": "Unique occasions deserve a unique setting. It is therefore only natural that our Skyline Suite offers high-end amenities and a special flair. On approximately 45 square meters, you will find a beautiful ambiance for extraordinary moments. \nThe comfortable, modern furnishings include a walk-in closet, a spacious bathroom with a rain shower and bathtub, and a canopy bed on which you will float as if on cloud nine. From the desk, you can gaze out at the Frankfurt skyline. Relax with a coffee from the espresso machine in your suite on the cozy sofa and enjoy the view of the beautiful Main Valley through the panoramic windows.",
+        "buttonText": "MORE INFO"
+      },
+      "longstay": {
+        "title": "LONG STAY APARTMENTS",
+        "description": "Long-term guests stay comfortably in beautiful apartments at Hotel Schöne Aussicht. They were extensively renovated in 2016 and tastefully furnished with high-quality, stylish Italian designer furniture. The perfect domicile for people who want to start a new chapter in Frankfurt or are on a temporary project assignment.\n\nThe apartments (72 sqm / 100 sqm) are located on the ground floor of our hillside building. Huge panoramic windows offer an unobstructed view of Frankfurt – especially in the evening hours when the skyline and city are illuminated, it is a sheer delight.\n\nThe generous living area features a comfortable sofa, coffee table, and flatscreen TV. The dining area adjoins the fully equipped open kitchen. The separate bedroom has a double bed and built-in wardrobes, while the bright, newly renovated bathroom has natural light, a bathtub, and a shower. Underfloor heating, Wi-Fi, regular cleaning, provision of bed linen and towels, and a laundry service upon request are further amenities offered here.\n\nThese apartments are reserved exclusively for longer-term guests. For details, please call us or download the Business Apartments brochure.",
+        "buttonText": "MORE INFO"
+      }
+    },
+    "amenities": {
+      "breakfast": "BREAKFAST",
+      "wifi": "WLAN",
+      "tv": "SMART-TV",
+      "key": "E-KEY",
+      "shower": "SHOWER",
+      "mini_bar": "MINI-BAR",
+      "bathtub": "BATHTUB",
+      "coffee_maker": "COFFEE MAKER",
+      "hair_dryer": "HAIR DRYER",
+      "laundry_service": "LAUNDRY SERVICE"
+    }
+  },
+  "meetings": {
+  "roomCapacities": {
+    "title": "Room Capacities",
+    "text1": "Our conference rooms range from 30 sqm to 100 sqm and are therefore suitable for small working groups and groups of up to 75 people.",
+    "text2": "All seminar and conference rooms have natural light and are equipped with the conference technology you require. Each room opens directly onto a terrace.",
+    "text3": "When the weather is good, you can also work undisturbed on our spacious roof terrace."
+  },
+  "table": {
+    "headers": {
+      "rooms": "Rooms",
+      "cinema": "Cinema Seating",
+      "parliamentary": "Parliamentary / Row Seating",
+      "banquet": "Banquet / Round Tables"
+    },
+    "rows": [
+      {
+        "cinema": "80 persons",
+        "parliamentary": "39 persons",
+        "banquet": "70 persons"
+      },
+      {
+        "cinema": "35 persons",
+        "parliamentary": "18 persons",
+        "banquet": "32 persons"
+      },
+      {
+        "cinema": "20 persons",
+        "parliamentary": "10 persons",
+        "banquet": "20 persons"
+      }
+    ]
+  },
+  "techSection": {
+    "title": "Technical Equipment & Services",
+    "text1": "Modern conference technology is available for your meeting room. As part of a conference package, we can equip your seminar room with a beamer, overhead projector, screen, flip chart, pinboard, lectern, moderator's kit, notepads, pens, etc. ISDN connection and wireless LAN are available.",
+    "text2": "We are happy to support the smooth running of your event with secretarial services such as copy service.",
+    "text3": "If you need additional conference technology, or only want to use individual devices independently of a conference package, we will be happy to provide them for you.",
+    "alt": "Technical Equipment"
+  },
+  "packagesSection": {
+    "title": "Conference Packages & Price Inquiry",
+    "text1": "Every conference is prepared and accompanied by our event service. In addition to the desired conference equipment, we offer various conference packages so that you are well taken care of throughout the day and into the evening.",
+    "text2": "We are happy to accommodate special dietary requests and of course we will provide you with an individual offer.",
+    "text3": "For price orientation, please contact us.",
+    "button": "Inquire now",
+    "alt": "Meeting Packages"
+  }
+},
+"leisure": {
+  "intro": {
+    "text1": "In Frankfurt, a quiet location and a short distance to the city center are not mutually exclusive. From Schöne Aussicht, you can quickly reach the city center, the airport, the main train station, and the banking district by car or public transport, and immerse yourself in Frankfurt's cultural and event program at any time.",
+    "text2": "But the contrast program is also attractive: Our hotel is located in the Bergen-Enkheim district on the edge of Frankfurt's Green Belt with magnificent orchards and forests. Those who wish can experience a piece of historic Frankfurt in the Bergen district, which has retained a lovable provincial character."
+  },
+  "culture": {
+    "title": "Bergen Culture & Town History",
+    "text1": "Near Schöne Aussicht is the Nikolauskapelle (1524), which today regularly hosts cultural events and festivities. On a walk through Bergen, you can discover historic buildings.",
+    "text2": "Particularly beautiful is the Gothic town hall, which has existed since 1300 and today houses the local history museum. Besides the late Gothic defense tower, which was built in 1472 together with the Bergen city wall, the many well-preserved half-timbered houses are also worth seeing.",
+    "alt": "Bergen Culture"
+  },
+  "fitness": {
+    "title": "Fitness & Wellness",
+    "text1": "The Riedbad, a modern outdoor and indoor pool with a large sauna area and fitness studio, is only a minute's drive from the hotel.",
+    "alt": "Fitness & Wellness"
+  },
+  "nature": {
+    "title": "Nature & Activity",
+    "text1": "Schöne Aussicht is located in the middle of Frankfurt's Green Belt, with over 80 square kilometers our most important local recreation area. Perfect for cyclists, runners and walkers who want to experience diverse nature with orchards, floodplain and hill landscapes, dunes and ponds.",
+    "text2": "The Green Belt cycle path runs 62.5 kilometers around the center of Frankfurt – from our hotel it's only 300 meters to the Green Belt path.",
+    "text3": "Immediately next to Schöne Aussicht on the Bergen slope are orchards that provide a habitat for many animal and plant species. In summer, colorful flowering meadows serve as breeding grounds for many bird species such as nightingales, green woodpeckers and redstarts.",
+    "text4": "The Regional Park Route is part of the historic trade route VIA REGIA between Frankfurt and Leipzig. Worth a visit is the 'Entrée Hohe Straße' – from here the view extends far into the surrounding countryside.",
+    "moreInfo": "More info",
+    "alt": "Nature & Activity"
+  },
+  "history": {
+    "title": "Historical",
+    "text1": "Since the time of Goethe (*1759-1832) – certainly one of the most prominent visitors to our traditional house – Schöne Aussicht has been a popular destination for people from the region and a valued address for guests from all over the world.",
+    "text2": "Friendly service, good cuisine, the wonderful location and the pleasant atmosphere ensure that this fine tradition continues.",
+    "alt": "Historical View"
+  }
+},
+"jobs": {
+  "intro": {
+    "text1": "Hotel Schöne Aussicht is a three-star hotel with 48 rooms in the eastern Frankfurt district of Bergen-Enkheim. We offer good comfort, a personal family atmosphere and a fantastic view of Frankfurt. Business travelers and trade fair visitors as well as private travelers are among our guests. After extensive renovation work, we are running the 'Schöne Aussicht' with a new, dynamic team.",
+    "text2": "To strengthen our team we are looking for a"
+  },
+  "currentPosition": "Current Position",
+  "speaksForYouTitle": "What speaks for you",
+  "tasksTitle": "Your tasks",
+  "speaksForUsTitle": "What speaks for us",
+  "hotelName": "Schöne Aussicht",
+  "address": "Im Sperber 24 | 60388 Frankfurt am Main, Germany",
+  "emailLabel": "Email",
+  "internetLabel": "Website",
+  "frontOffice": {
+    "title": "FRONT OFFICE MANAGER (M/F)",
+    "speaksForYou": [
+      "completed vocational training or degree in hotel management",
+      "Professional experience in the hotel industry and at the reception desk",
+      "Communication skills & empathy",
+      "Pleasant appearance, impeccable manners",
+      "Structured and independent way of working",
+      "Very good German and English skills, other foreign languages are very welcome"
+    ],
+    "tasks": [
+      "Management of the front office team",
+      "Coordination of daily arrivals and departures",
+      "Creation of duty rosters and vacation requests",
+      "Processing inquiries, making reservations and bookings (PROTEL)",
+      "Portal maintenance with channel manager Siteminder",
+      "Experience in conference sales desired",
+      "Care of major clients"
+    ],
+    "finalText": "Please send your detailed application documents by email to:"
+  },
+  "receptionist": {
+    "title": "(FT/PT) RECEPTIONIST (M/F/D)",
+    "speaksForYou": [
+      "Completed vocational training and ideally already professional experience in hotels of similar size",
+      "Communication skills & empathy",
+      "Pleasant appearance, impeccable manners",
+      "Good language skills in German and English, other language skills are very welcome"
+    ],
+    "tasks": [
+      "Welcoming our guests, check-in/check-out of guests",
+      "Reservations for rooms and events",
+      "Creation of schedules for events",
+      "Personal and telephone advice and support for our guests"
+    ],
+    "finalText": "We look forward to receiving your detailed application documents by email to:"
+  },
+  "speaksForUs": [
+    "Friendly team",
+    "Very good, above-average pay",
+    "Reliable working hours",
+    "Exciting environment with the opportunity to implement your own ideas",
+    "Pleasant working atmosphere"
+  ],
+  "initiative": {
+    "title": "Speculative applications",
+    "text1": "Would you like to work at Hotel Schöne Aussicht but can't find a suitable job offer? Feel free to send us a speculative application, because we are always looking for people who are at home professionally in the hotel or catering industry and are looking for a new job ...",
+    "text2": "What is important to us is that you have relevant professional experience, are a good team player and enjoy working for our guests. We offer you a pleasant working atmosphere in a friendly team, attractive pay and flexible working hours on request.",
+    "emailLabel": "Email",
+    "sendTo": "Please send your speculative application to"
+  }
+},
+"location": {
+  "exteriorAlt": "Hotel Schöne Aussicht Exterior",
+  "locationTitle": "Location, Directions, Parking",
+  "locationText": "Schöne Aussicht is located in the heart of the Rhine-Main metropolitan region – from here you are quickly in Frankfurt city center, at the main train station and at Frankfurt Airport.",
+  "openInGoogleMaps": "Open in Google Maps",
+  "parkingTitle": "Free Parking",
+  "parkingText1": "We have some hotel parking spaces, but you can also park on the street around the hotel. In addition to the hotel parking lot directly next to the entrance, there are additional parking spaces below the house. Once you have unloaded your luggage at Schöne Aussicht, you can also park there free of charge.",
+  "parkingText2": "However, you have to drive around the block: Please drive down the hill from the hotel and after 100 m turn right into Heinrich-Bingemer-Weg, after 110 m turn right into Röhrtengasse and after 50 m turn right into Am Wildhof. Here you will find hotel parking spaces at the end of the street. From there you can reach the main entrance via a spiral staircase.",
+  "parkingAlt": "Parking area"
+},
+"footer": {
+  "impressum": "Legal Notice",
+  "datenschutz": "Privacy Policy"
+},
+"impressum": {
+  "addressTitle": "Address",
+  "hotelName": "Schöne Aussicht",
+  "companyName": "KL Hotels GmbH",
+  "street": "Im Sperber 24",
+  "city": "D-60388 Frankfurt am Main, Germany",
+  "representedBy": "Represented by the managing directors:",
+  "managingDirectors": "Alex Khanna, Anket Khanna, Akshy Lund and Ekant Lund",
+  "tel": "Tel. +49 69 333 222 33",
+  "fax": "Fax: +49 69 333 222 55",
+  "email": "Email: info@schoene-aussicht.de",
+  "website": "Website: www.schoene-aussicht.de",
+  "vatId": "VAT ID: DE325743412",
+  "commercialRegister": "Commercial Register: Frankfurt/M HRB 115991",
+  "technicalMaintenance": "Technical Maintenance",
+  "ffmMedia": "ffm.media e.K.",
+  "ffmAddress": "Paul-Ehrlich-Str.38\n63322 Rödermark near Frankfurt",
+  "ffmTel": "Tel.: 069- 3487 311 80",
+  "ffmEmail": "Email: service@ffm.media",
+  "ffmWebsite": "Website: www.ffm.media",
+  "legalNotes": "Legal Notes:",
+  "contentTitle": "1. Content of the Online Offer",
+  "contentText": "The author assumes no liability for the timeliness, accuracy, completeness or quality of the information provided. Liability claims against the author relating to material or immaterial damage caused by the use or non-use of the information provided or by the use of incorrect or incomplete information are fundamentally excluded, unless there is evidence of wilful intent or gross negligence on the part of the author. All offers are subject to change and non-binding. The author expressly reserves the right to change, supplement, delete or temporarily or permanently discontinue publication of parts of the pages or the entire offer without separate notice.",
+  "linksTitle": "2. References and Links",
+  "linksText": "In the case of direct or indirect references to external websites (\"links\") that are outside the author's area of responsibility, liability would only come into force if the author has knowledge of the content and it is technically possible and reasonable for him to prevent use in the event of illegal content. The author hereby expressly declares that at the time the links were created, the corresponding linked pages were free of illegal content. The author has no influence whatsoever on the current and future design and content of the linked pages. Therefore, he hereby expressly distances himself from all content of all linked pages that have been changed after the link was created. This statement applies to all links and references set within the company's own website as well as to external entries in guest books, discussion forums and mailing lists set up by the author. Liability for illegal, incorrect or incomplete content and particularly for damage arising from the use or non-use of such information lies solely with the provider of the page to which reference is made, not with the person who merely refers to the respective publication via links.",
+  "copyrightTitle": "3. Copyright and Trademark Law",
+  "copyrightText": "The author endeavours to observe the copyrights of the graphics, sound documents, video sequences and texts used in all publications, to use graphics, sound documents, video sequences and texts created by himself or to use licence-free graphics, sound documents, video sequences and texts. All trademarks and brand names mentioned within the website and possibly protected by third parties are subject without restriction to the provisions of the applicable trademark law and the ownership rights of the respective registered owners. The mere mention does not imply that trademarks are not protected by third party rights! The copyright for published objects created by the author remains solely with the author of the pages. Reproduction or use of such graphics, sound documents, video sequences and texts in other electronic or printed publications is not permitted without the express consent of the author.",
+  "validityTitle": "4. Legal Validity of this Disclaimer",
+  "validityText": "This disclaimer is to be regarded as part of the website from which reference was made to this page. If parts or individual formulations of this text do not, no longer or do not completely comply with the applicable legal situation, the remaining parts of the document remain unaffected in their content and validity."
+},
+"privacy": {
+  "title": "Privacy Policy",
+  "section1": {
+    "title": "1. Data protection at a glance",
+    "general": {
+      "title": "General information",
+      "text": "The following information provides a simple overview of what happens to your personal data when you visit this website. Personal data is any data with which you can be personally identified. Detailed information on data protection can be found in our privacy policy listed below this text."
+    },
+    "dataCollection": {
+      "title": "Data collection on this website",
+      "text": "The data processing on this website is carried out by the website operator. You can find their contact details in the section \"Notice about the responsible party\" in this privacy policy."
+    },
+    "howWeCollect": {
+      "title": "How do we collect your data?",
+      "text": "Your data is collected firstly when you provide it to us. This may be data that you enter into a contact form, for example. Other data is collected automatically or after your consent when visiting the website by our IT systems. These are mainly technical data (e.g. internet browser, operating system or time of page view). This data is collected automatically as soon as you enter this website."
+    },
+    "whatWeUse": {
+      "title": "What do we use your data for?",
+      "text": "Some of the data is collected to ensure error-free provision of the website. Other data may be used to analyze your user behavior."
+    },
+    "yourRights": {
+      "title": "What rights do you have regarding your data?",
+      "text": "You have the right at any time to receive information free of charge about the origin, recipient and purpose of your stored personal data. You also have the right to request the correction or deletion of this data. If you have given consent to data processing, you can revoke this consent at any time for the future. You also have the right, under certain circumstances, to request the restriction of processing of your personal data. Furthermore, you have the right to lodge a complaint with the competent supervisory authority. You can contact us at any time about this and other questions on the subject of data protection."
+    },
+    "thirdPartyTools": {
+      "title": "Analysis tools and third-party tools",
+      "text": "When you visit this website, your surfing behavior may be statistically evaluated. This is done primarily with so-called analysis programs. Detailed information on these analysis programs can be found in the following privacy policy."
+    }
+  },
+  "section2": {
+    "title": "2. Hosting",
+    "externalHosting": {
+      "title": "External hosting",
+      "text": "This website is hosted externally. The personal data collected on this website is stored on the host's servers. This may primarily include IP addresses, contact requests, meta and communication data, contract data, contact details, names, website accesses and other data generated via a website. External hosting is carried out for the purpose of fulfilling the contract with our potential and existing customers (Art. 6 para. 1 lit. b GDPR) and in the interest of a secure, fast and efficient provision of our online offering by a professional provider (Art. 6 para. 1 lit. f GDPR). If consent has been requested, processing is carried out exclusively on the basis of Art. 6 para. 1 lit. a GDPR and § 25 para. 1 TTDSG, insofar as the consent includes the storage of cookies or access to information on the user's device (e.g. device fingerprinting) within the meaning of the TTDSG. Consent can be revoked at any time. Our host(s) will only process your data to the extent necessary to fulfill their performance obligations and will follow our instructions regarding this data.",
+      "note": "We have concluded a data processing agreement (DPA) to ensure the protection of your data according to GDPR standards."
+    },
+    "dataProcessing": {
+      "text": "We have concluded a data processing agreement (DPA) for the use of the above-mentioned service. This is a contract required by data protection law, which ensures that the processor only processes the personal data of our website visitors in accordance with our instructions and in compliance with the GDPR."
+    }
+  },
+  "section3": {
+    "title": "3. General information and mandatory information",
+    "dataProtection": {
+      "title": "Data protection",
+      "text1": "The operators of these pages take the protection of your personal data very seriously. We treat your personal data confidentially and in accordance with the statutory data protection regulations and this privacy policy.",
+      "text2": "When you use this website, various personal data is collected. Personal data is data with which you can be personally identified. This privacy policy explains what data we collect and what we use it for. It also explains how and for what purpose this is done.",
+      "text3": "Please note that data transmission over the Internet (e.g. communication by email) may have security vulnerabilities. Complete protection of data against access by third parties is not possible."
+    },
+    "responsibleParty": {
+      "title": "Notice about the responsible party",
+      "note": "The responsible party is the natural or legal person who alone or jointly with others decides on the purposes and means of processing personal data (e.g. names, email addresses, etc.)."
+    },
+    "retentionPeriod": {
+      "title": "Storage period",
+      "text": "Unless a more specific storage period has been specified in this privacy policy, your personal data will remain with us until the purpose for data processing no longer applies. If you assert a justified request for deletion or revoke your consent to data processing, your data will be deleted unless we have other legally permissible reasons for storing your personal data (e.g. tax or commercial retention periods); in the latter case, deletion will take place after these reasons cease to apply."
+    },
+    "legalBasis": {
+      "title": "General information on the legal bases for data processing on this website",
+      "text": "If you have consented to data processing, we process your personal data on the basis of Art. 6 para. 1 lit. a GDPR or Art. 9 para. 2 lit. a GDPR, if special data categories according to Art. 9 para. 1 GDPR are processed. In the case of express consent to the transfer of personal data to third countries, data processing is also carried out on the basis of Art. 49 para. 1 lit. a GDPR. If you have consented to the storage of cookies or access to information on your device (e.g. via device fingerprinting), data processing is also carried out on the basis of § 25 para. 1 TTDSG. Consent can be revoked at any time. If your data is necessary for the performance of a contract or for the implementation of pre-contractual measures, we process your data on the basis of Art. 6 para. 1 lit. b GDPR. Furthermore, we process your data if this is necessary for compliance with a legal obligation on the basis of Art. 6 para. 1 lit. c GDPR. Data processing may also be carried out on the basis of our legitimate interest according to Art. 6 para. 1 lit. f GDPR. Information on the relevant legal bases in each individual case is provided in the following paragraphs of this privacy policy."
+    },
+    "dataTransferUSA": {
+      "title": "Notice about data transfer to the USA and other third countries",
+      "text": "Among other things, we use tools from companies based in the USA or other third countries that are not secure under data protection law. If these tools are active, your personal data may be transferred to these third countries and processed there. Please note that a level of data protection comparable to the EU cannot be guaranteed in these countries. For example, US companies are obliged to disclose personal data to security authorities without you as the data subject being able to take legal action against this. It cannot therefore be ruled out that US authorities (e.g. intelligence services) process, evaluate and permanently store your data located on US servers for monitoring purposes. We have no influence on these processing activities."
+    },
+    "withdrawalOfConsent": {
+      "title": "Revocation of your consent to data processing",
+      "text": "Many data processing operations are only possible with your express consent. You can revoke consent you have already given at any time. The legality of the data processing carried out up to the revocation remains unaffected by the revocation."
+    },
+    "objectionRight": {
+      "title": "Right to object to data collection in special cases and to direct marketing (Art. 21 GDPR)",
+      "text": "IF DATA PROCESSING IS CARRIED OUT ON THE BASIS OF ART. 6 PARA. 1 LIT. E OR F GDPR, YOU HAVE THE RIGHT TO OBJECT TO THE PROCESSING OF YOUR PERSONAL DATA AT ANY TIME FOR REASONS ARISING FROM YOUR PARTICULAR SITUATION; THIS ALSO APPLIES TO PROFILING BASED ON THESE PROVISIONS. THE RESPECTIVE LEGAL BASIS ON WHICH PROCESSING IS BASED CAN BE FOUND IN THIS PRIVACY POLICY. IF YOU OBJECT, WE WILL NO LONGER PROCESS YOUR AFFECTED PERSONAL DATA UNLESS WE CAN DEMONSTRATE COMPELLING LEGITIMATE GROUNDS FOR THE PROCESSING THAT OVERRIDE YOUR INTERESTS, RIGHTS AND FREEDOMS, OR THE PROCESSING SERVES THE ESTABLISHMENT, EXERCISE OR DEFENSE OF LEGAL CLAIMS (OBJECTION PURSUANT TO ART. 21 PARA. 1 GDPR). IF YOUR PERSONAL DATA IS PROCESSED FOR DIRECT MARKETING PURPOSES, YOU HAVE THE RIGHT TO OBJECT AT ANY TIME TO THE PROCESSING OF YOUR PERSONAL DATA FOR THE PURPOSE OF SUCH MARKETING; THIS ALSO APPLIES TO PROFILING INSOFAR AS IT IS ASSOCIATED WITH SUCH DIRECT MARKETING. IF YOU OBJECT, YOUR PERSONAL DATA WILL NO LONGER BE USED FOR DIRECT MARKETING PURPOSES (OBJECTION PURSUANT TO ART. 21 PARA. 2 GDPR).",
+      "note": "The full text is available in the web version in accordance with legal requirements."
+    },
+    "complaintRight": {
+      "title": "Right to lodge a complaint with the competent supervisory authority",
+      "text": "In the event of violations of the GDPR, data subjects have the right to lodge a complaint with a supervisory authority, in particular in the member state of their habitual residence, their place of work or the place of the alleged violation. The right to lodge a complaint is without prejudice to other administrative or judicial remedies."
+    },
+    "dataPortability": {
+      "title": "Right to data portability",
+      "text": "You have the right to have data that we process automatically on the basis of your consent or in performance of a contract handed over to you or to a third party in a common, machine-readable format. If you request the direct transfer of the data to another controller, this will only be done insofar as it is technically feasible."
+    },
+    "accessRectificationErasure": {
+      "title": "Information, correction and deletion",
+      "text": "Within the framework of the applicable legal provisions, you have the right at any time to free information about your stored personal data, its origin and recipient and the purpose of data processing and, if applicable, a right to correction or deletion of this data. You can contact us at any time about this and other questions on the subject of personal data."
+    },
+    "restrictionOfProcessing": {
+      "title": "Right to restriction of processing",
+      "text": "You have the right to request the restriction of processing of your personal data. You can contact us at any time about this. The right to restriction of processing exists in the following cases:",
+      "cases": [
+        "If you dispute the accuracy of your personal data stored with us, we usually need time to verify this. For the duration of the verification, you have the right to request the restriction of processing of your personal data.",
+        "If the processing of your personal data was/is unlawful, you can request the restriction of data processing instead of deletion.",
+        "If we no longer need your personal data, but you need it to exercise, defend or assert legal claims, you have the right to request the restriction of processing of your personal data instead of deletion.",
+        "If you have lodged an objection pursuant to Art. 21 para. 1 GDPR, a balancing of your and our interests must be carried out. As long as it has not yet been determined whose interests prevail, you have the right to request the restriction of processing of your personal data.",
+        "If you have restricted the processing of your personal data, this data – apart from being stored – may only be processed with your consent or for the assertion, exercise or defense of legal claims or for the protection of the rights of another natural or legal person or for reasons of important public interest of the European Union or a member state."
+      ]
+    },
+    "sslTls": {
+      "title": "SSL or TLS encryption",
+      "text": "For security reasons and to protect the transmission of confidential content, such as orders or inquiries that you send to us as the site operator, this site uses SSL or TLS encryption. You can recognize an encrypted connection by the fact that the address line of the browser changes from \"http://\" to \"https://\" and by the lock symbol in your browser line. If SSL or TLS encryption is activated, the data you transmit to us cannot be read by third parties."
+    },
+    "objectionToAdvertisingEmails": {
+      "title": "Objection to advertising emails",
+      "text": "The use of contact data published within the scope of the imprint obligation to send unsolicited advertising and information materials is hereby objected to. The operators of the pages expressly reserve the right to take legal action in the event of the unsolicited sending of advertising information, for example through spam emails."
+    }
+  },
+  "section4": {
+    "title": "4. Data collection on this website",
+    "cookies": {
+      "title": "Cookies",
+      "text1": "Our websites use so-called \"cookies\". Cookies are small data packets and do no harm to your device. They are stored either temporarily for the duration of a session (session cookies) or permanently (permanent cookies) on your device. Session cookies are automatically deleted at the end of your visit. Permanent cookies remain stored on your device until you delete them yourself or until they are automatically deleted by your web browser.",
+      "text2": "Cookies may come from us (first-party cookies) or from third-party companies (so-called third-party cookies). Third-party cookies enable the integration of certain services from third-party companies within websites (e.g. cookies for processing payment services).",
+      "text3": "Cookies have various functions. Many cookies are technically necessary because certain website functions would not work without them (e.g. the shopping cart function or the display of videos). Other cookies may be used to analyze user behavior or for advertising purposes.",
+      "text4": "Cookies that are necessary to carry out the electronic communication process, to provide certain functions you desire (e.g. for the shopping cart function) or to optimize the website (e.g. cookies to measure web audience) (necessary cookies) are stored on the basis of Art. 6 para. 1 lit. f GDPR, unless another legal basis is specified. The website operator has a legitimate interest in storing necessary cookies for the technically error-free and optimized provision of its services. If consent to the storage of cookies and comparable recognition technologies has been requested, processing is carried out exclusively on the basis of this consent (Art. 6 para. 1 lit. a GDPR and § 25 para. 1 TTDSG); consent can be revoked at any time.",
+      "text5": "You can set your browser to inform you about the setting of cookies and to allow cookies only in individual cases, to exclude the acceptance of cookies for certain cases or in general, and to activate the automatic deletion of cookies when closing the browser. If cookies are deactivated, the functionality of this website may be limited. You can find out which cookies and services are used on this website in this privacy policy."
+    },
+    "usercentrics": {
+      "title": "Consent with Usercentrics",
+      "text1": "This website uses Usercentrics consent technology to obtain your consent to store certain cookies on your device or to use certain technologies and to document this in compliance with data protection regulations. The provider of this technology is Usercentrics GmbH, Sendlinger Straße 7, 80331 Munich, website: https://usercentrics.com/ (hereinafter \"Usercentrics\").",
+      "text2": "When you enter our website, the following personal data is transmitted to Usercentrics:",
+      "transferredData": [
+        "Your consent(s) or revocation of your consent(s)",
+        "Your IP address",
+        "Information about your browser",
+        "Information about your device",
+        "Time of your visit to the website"
+      ],
+      "text3": "Furthermore, Usercentrics stores a cookie in your browser in order to be able to assign the consents given or their revocation to you. The data collected in this way is stored until you ask us to delete it, delete the Usercentrics cookie yourself or the purpose for data storage no longer applies. Mandatory legal retention obligations remain unaffected.",
+      "text4": "The Usercentrics banner on this website was configured with the help of eRecht24. You can recognize this by the appearance of the eRecht24 logo in the banner. To display the eRecht24 logo in the banner, a connection to the eRecht24 image server is established. The IP address is also transmitted, but is only stored in anonymized form in the server logs. The eRecht24 image server is located in Germany with a German provider. The banner itself is provided exclusively by Usercentrics.",
+      "text5": "Usercentrics is used to obtain the legally required consents for the use of certain technologies. The legal basis for this is Art. 6 para. 1 lit. c GDPR. We have concluded a data processing agreement (DPA) for the use of the above-mentioned service."
+    },
+    "contactForm": {
+      "title": "Inquiry by email, telephone or fax",
+      "text1": "If you contact us by email, telephone or fax, your inquiry including all resulting personal data (name, inquiry) will be stored and processed by us for the purpose of processing your request. We do not pass on this data without your consent.",
+      "text2": "This data is processed on the basis of Art. 6 para. 1 lit. b GDPR if your inquiry is related to the performance of a contract or is necessary for the implementation of pre-contractual measures. In all other cases, the processing is based on our legitimate interest in the effective processing of inquiries addressed to us (Art. 6 para. 1 lit. f GDPR) or on your consent (Art. 6 para. 1 lit. a GDPR) if this has been requested; consent can be revoked at any time.",
+      "text3": "The data you send to us via contact inquiries will remain with us until you ask us to delete it, revoke your consent to storage or the purpose for data storage no longer applies (e.g. after your request has been processed). Mandatory legal provisions – in particular legal retention periods – remain unaffected."
+    }
+  },
+  "section5": {
+    "title": "5. Analysis tools and advertising",
+    "googleAnalytics": {
+      "text1": "This website uses functions of the web analysis service Google Analytics. The provider is Google Ireland Limited (\"Google\"), Gordon House, Barrow Street, Dublin 4, Ireland.",
+      "text2": "Google Analytics enables the website operator to analyze the behavior of website visitors. The website operator receives various usage data, such as page views, time spent, operating systems used and user origin. This data is summarized in a user ID and assigned to the respective device of the website visitor.",
+      "text3": "Furthermore, with Google Analytics we can record your mouse and scroll movements and clicks, among other things. Google Analytics also uses various modeling approaches to supplement the recorded data sets and uses machine learning technologies in data analysis.",
+      "text4": "Google Analytics uses technologies that enable the recognition of the user for the purpose of analyzing user behavior (e.g. cookies or device fingerprinting). The information collected by Google about the use of this website is usually transmitted to a Google server in the USA and stored there.",
+      "text5": "This service is used on the basis of your consent pursuant to Art. 6 para. 1 lit. a GDPR and § 25 para. 1 TTDSG. Consent can be revoked at any time.",
+      "text6": "Data transfer to the USA is based on the EU Commission's standard contractual clauses. Details can be found here: https://privacy.google.com/businesses/controllerterms/mccs/",
+      "text7": "You can prevent the collection and processing of your data by Google by downloading and installing the browser plugin available at the following link: https://tools.google.com/dlpage/gaoptout?hl=en",
+      "text8": "More information on how Google Analytics handles user data can be found in Google's privacy policy: https://support.google.com/analytics/answer/6004245?hl=en. We have concluded a data processing agreement with Google and fully implement the strict requirements of the German data protection authorities when using Google Analytics."
+    }
+  },
+  "section6": {
+    "title": "6. Plugins and tools",
+    "googleFonts": {
+      "title": "Google Fonts (local hosting)",
+      "text": "This site uses so-called Google Fonts, which are provided by Google, for the uniform display of fonts. The Google Fonts are installed locally. There is no connection to Google servers. Further information about Google Fonts can be found at https://developers.google.com/fonts/faq and in Google's privacy policy: https://policies.google.com/privacy?hl=en."
+    },
+    "googleMaps": {
+      "title": "Google Maps",
+      "text": "This site uses the map service Google Maps. The provider is Google Ireland Limited (\"Google\"), Gordon House, Barrow Street, Dublin 4, Ireland. To use the functions of Google Maps, it is necessary to store your IP address. This information is usually transmitted to a Google server in the USA and stored there. The provider of this site has no influence on this data transfer. When Google Maps is activated, Google may use Google Fonts for the purpose of uniform display of fonts. When you call up Google Maps, your browser loads the required web fonts into your browser cache to display texts and fonts correctly. The use of Google Maps is in the interest of an attractive presentation of our online offers and easy findability of the locations we have indicated on the website. This constitutes a legitimate interest within the meaning of Art. 6 para. 1 lit. f GDPR. If consent has been requested, processing is carried out exclusively on the basis of Art. 6 para. 1 lit. a GDPR and § 25 para. 1 TTDSG, insofar as the consent includes the storage of cookies or access to information on the user's device (e.g. device fingerprinting) within the meaning of the TTDSG. Consent can be revoked at any time. Data transfer to the USA is based on the EU Commission's standard contractual clauses. Details can be found here: https://privacy.google.com/businesses/gdprcontrollerterms/ and https://privacy.google.com/businesses/gdprcontrollerterms/sccs/. More information on handling user data can be found in Google's privacy policy: https://policies.google.com/privacy?hl=en."
+    }
+  }
+}
+}

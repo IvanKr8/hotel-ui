@@ -1,0 +1,191 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import Container from '../components/Container.astro';
+import { getLangFromCookies } from '../utils/lang';
+
+import galleryBg from "../assets/images/gallery-bg.jpg";
+import img1 from "../assets/images/gallery-bg-1.jpg";
+import img2 from "../assets/images/gallery-bg-2.jpg";
+import img3 from "../assets/images/gallery-bg-3.jpg";
+import img4 from "../assets/images/gallery-bg-4.jpg";
+import img5 from "../assets/images/gallery-bg-5.jpg";
+import img6 from "../assets/images/gallery-bg-6.jpg";
+import img7 from "../assets/images/gallery-bg-7.jpg";
+import img8 from "../assets/images/gallery-bg-8.jpg";
+import img9 from "../assets/images/gallery-bg-9.jpg";
+
+import de from '../i18n/de.json';
+import en from '../i18n/en.json';
+
+const lang = getLangFromCookies(Astro);
+const t = lang === 'de' ? de : en;
+
+const images = [
+  { src: img1.src, alt: "Gallery Image 1" },
+  { src: img2.src, alt: "Gallery Image 2" },
+  { src: img3.src, alt: "Gallery Image 3" },
+  { src: img4.src, alt: "Gallery Image 4" },
+  { src: img5.src, alt: "Gallery Image 5" },
+  { src: img6.src, alt: "Gallery Image 6" },
+  { src: img7.src, alt: "Gallery Image 7" },
+  { src: img8.src, alt: "Gallery Image 8" },
+  { src: img9.src, alt: "Gallery Image 9" }
+];
+---
+
+<Layout title={lang === 'de' ? "Galerie | Schöne Aussicht" : "Gallery | Schöne Aussicht"}>
+  <Hero title={t.nav.gallery} backgroundSrc={galleryBg.src} />
+
+  <main class="py-12 md:py-20 xl:py-24 font-body text-[#323232]">
+    <Container>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6" id="gallery-grid">
+        {images.map((img, index) => (
+          <div 
+            class="relative group overflow-hidden shadow-md rounded-sm aspect-[4/5] md:aspect-square reveal-up cursor-pointer" 
+            style={`transition-delay: ${index * 50}ms`}
+            data-index={index}
+          >
+            <img 
+              src={img.src} 
+              alt={img.alt} 
+              class="w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-110" 
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
+                <span class="text-white border border-white/50 px-4 py-2 text-xs uppercase tracking-widest backdrop-blur-sm">
+                    {t.view}
+                </span>
+            </div>
+          </div>
+        ))}
+      </div>
+    </Container>
+  </main>
+
+  <div id="lightbox" class="fixed inset-0 z-[100] bg-black/95 flex items-center justify-center opacity-0 pointer-events-none transition-opacity duration-300 select-none">
+    <button id="close-lightbox" class="absolute top-6 right-6 text-white text-4xl z-[110] hover:text-[#E4A464] transition-colors">&times;</button>
+    
+    <button id="prev-btn" class="absolute left-4 top-1/2 -translate-y-1/2 text-white p-4 z-[110] hover:text-[#E4A464] hidden md:block">
+      <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+    
+    <button id="next-btn" class="absolute right-4 top-1/2 -translate-y-1/2 text-white p-4 z-[110] hover:text-[#E4A464] hidden md:block">
+      <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+
+    <div class="w-full h-full flex items-center justify-center p-4 md:p-12">
+      <img id="lightbox-img" src="" alt="" class="max-w-full max-h-full object-contain shadow-2xl transition-transform duration-300" />
+    </div>
+    
+    <div id="lightbox-counter" class="absolute bottom-6 left-1/2 -translate-x-1/2 text-white/60 text-sm font-body tracking-widest"></div>
+  </div>
+</Layout>
+
+<script define:vars={{ images }}>
+  let currentIndex = 0;
+
+  function initGallery() {
+    const galleryItems = document.querySelectorAll('[data-index]');
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const closeBtn = document.getElementById('close-lightbox');
+    const prevBtn = document.getElementById('prev-btn');
+    const nextBtn = document.getElementById('next-btn');
+    const counter = document.getElementById('lightbox-counter');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal-up').forEach((el) => observer.observe(el));
+
+    galleryItems.forEach(item => {
+      item.addEventListener('click', () => {
+        currentIndex = parseInt(item.getAttribute('data-index'));
+        updateLightbox();
+        lightbox.classList.remove('opacity-0', 'pointer-events-none');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    function updateLightbox() {
+      const img = images[currentIndex];
+      lightboxImg.style.opacity = '0';
+      
+      setTimeout(() => {
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        counter.textContent = `${currentIndex + 1} / ${images.length}`;
+        lightboxImg.style.opacity = '1';
+      }, 150);
+    }
+
+    function showNext() {
+      currentIndex = (currentIndex + 1) % images.length;
+      updateLightbox();
+    }
+
+    function showPrev() {
+      currentIndex = (currentIndex - 1 + images.length) % images.length;
+      updateLightbox();
+    }
+
+    function closeLightbox() {
+      lightbox.classList.add('opacity-0', 'pointer-events-none');
+      document.body.style.overflow = '';
+    }
+
+    nextBtn?.addEventListener('click', (e) => { e.stopPropagation(); showNext(); });
+    prevBtn?.addEventListener('click', (e) => { e.stopPropagation(); showPrev(); });
+    closeBtn?.addEventListener('click', closeLightbox);
+    lightbox?.addEventListener('click', closeLightbox);
+    
+    document.addEventListener('keydown', (e) => {
+      if (lightbox.classList.contains('opacity-0')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight') showNext();
+      if (e.key === 'ArrowLeft') showPrev();
+    });
+
+    let touchStartX = 0;
+    lightbox.addEventListener('touchstart', e => touchStartX = e.changedTouches[0].screenX);
+    lightbox.addEventListener('touchend', e => {
+      let touchEndX = e.changedTouches[0].screenX;
+      if (touchStartX - touchEndX > 50) showNext();
+      if (touchEndX - touchStartX > 50) showPrev();
+    });
+  }
+
+  initGallery();
+  document.addEventListener('astro:after-swap', initGallery);
+</script>
+
+<style is:global>
+  .font-body { font-family: 'Lato', sans-serif; }
+
+  .reveal-up {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform, opacity;
+  }
+
+  .reveal-up.active {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  body.overflow-hidden {
+    overflow: hidden;
+  }
+
+  #lightbox-img {
+    transition: opacity 0.2s ease-in-out;
+  }
+</style>

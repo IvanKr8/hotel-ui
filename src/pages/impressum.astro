@@ -1,0 +1,136 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import Container from '../components/Container.astro';
+import { getLangFromCookies } from '../utils/lang';
+
+import impressumBg from "../assets/images/impressum-bg.jpg";
+
+import de from '../i18n/de.json';
+import en from '../i18n/en.json';
+
+const lang = getLangFromCookies(Astro);
+const t = lang === 'de' ? de : en;
+---
+
+<Layout title={lang === 'de' ? "Impressum | Schöne Aussicht" : "Legal Notice | Schöne Aussicht"}>
+  <Hero title={lang === 'de' ? "Impressum" : "Legal Notice"} backgroundSrc={impressumBg.src} />
+
+  <main class="py-10 sm:py-14 md:py-16 lg:py-20 xl:py-24 font-body text-[#323232]">
+    <Container>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 lg:gap-24">
+        
+        <div class="space-y-8 reveal-left">
+          <section>
+            <h2 class="font-bold mb-4 text-lg uppercase tracking-wide">{t.impressum.addressTitle}</h2>
+            <address class="not-italic space-y-1 opacity-90">
+              <p class="font-bold">{t.impressum.hotelName}</p>
+              <p>{t.impressum.companyName}</p>
+              <p>{t.impressum.street}</p>
+              <p>{t.impressum.city}</p>
+            </address>
+          </section>
+
+          <section class="space-y-4 opacity-90">
+            <p>
+              <span class="block">{t.impressum.representedBy}</span>
+              {t.impressum.managingDirectors}
+            </p>
+            <p>
+              {t.impressum.tel}<br />
+              {t.impressum.fax}<br />
+              {t.impressum.email}<br />
+              {t.impressum.website}
+            </p>
+            <p>
+              {t.impressum.vatId}<br />
+              {t.impressum.commercialRegister}
+            </p>
+          </section>
+
+          <section>
+            <h2 class="font-bold mb-4 text-lg uppercase tracking-wide">{t.impressum.technicalMaintenance}</h2>
+            <div class="space-y-2 opacity-90">
+              <div class="mb-4">
+                 <p class="font-bold">{t.impressum.ffmMedia}</p>
+              </div>
+              <p>
+                {t.impressum.ffmAddress}
+              </p>
+              <p>
+                {t.impressum.ffmTel}<br />
+                {t.impressum.ffmEmail}<br />
+                {t.impressum.ffmWebsite}
+              </p>
+            </div>
+          </section>
+        </div>
+
+        <div class="space-y-8 reveal-right">
+          <h2 class="font-bold text-lg uppercase tracking-wide">{t.impressum.legalNotes}</h2>
+          
+          <section class="space-y-3">
+            <h3 class="font-bold">{t.impressum.contentTitle}</h3>
+            <p class="text-sm leading-relaxed opacity-80">
+              {t.impressum.contentText}
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h3 class="font-bold">{t.impressum.linksTitle}</h3>
+            <p class="text-sm leading-relaxed opacity-80">
+              {t.impressum.linksText}
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h3 class="font-bold">{t.impressum.copyrightTitle}</h3>
+            <p class="text-sm leading-relaxed opacity-80">
+              {t.impressum.copyrightText}
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h3 class="font-bold">{t.impressum.validityTitle}</h3>
+            <p class="text-sm leading-relaxed opacity-80">
+              {t.impressum.validityText}
+            </p>
+          </section>
+        </div>
+
+      </div>
+    </Container>
+  </main>
+</Layout>
+
+<script>
+  const observerOptions = { threshold: 0.1 };
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('active');
+      }
+    });
+  }, observerOptions);
+
+  document.querySelectorAll('.reveal-left, .reveal-right').forEach(el => observer.observe(el));
+</script>
+
+<style is:global>
+  .font-body { font-family: 'Lato', sans-serif; }
+  
+  .reveal-left {
+    opacity: 0;
+    transform: translateX(-30px);
+    transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .reveal-right {
+    opacity: 0;
+    transform: translateX(30px);
+    transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .reveal-left.active, .reveal-right.active {
+    opacity: 1;
+    transform: translateX(0);
+  }
+</style>

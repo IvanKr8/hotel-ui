@@ -1,0 +1,256 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Background from "../assets/images/conferences-bg.jpg";
+import Hero from '../components/Hero.astro';
+import Container from '../components/Container.astro';
+import { getLangFromCookies } from '../utils/lang';
+
+import techImage from "../assets/images/tech-room.jpg";
+import packageImage from "../assets/images/meeting-package.jpg";
+import GridBg from "../assets/images/background-grid.jpg";
+
+import de from '../i18n/de.json';
+import en from '../i18n/en.json';
+
+const lang = getLangFromCookies(Astro);
+const t = lang === 'de' ? de : en;
+
+const receptionLabel = lang === 'de' ? 'Rezeption' : 'Reception';
+
+const tableData = [
+  { room: "100qm", kino: t.meetings.table.rows[0].cinema, parlam: t.meetings.table.rows[0].parliamentary, bankett: t.meetings.table.rows[0].banquet },
+  { room: "45qm", kino: t.meetings.table.rows[1].cinema, parlam: t.meetings.table.rows[1].parliamentary, bankett: t.meetings.table.rows[1].banquet },
+  { room: "24qm", kino: t.meetings.table.rows[2].cinema, parlam: t.meetings.table.rows[2].parliamentary, bankett: t.meetings.table.rows[2].banquet },
+];
+---
+
+<Layout>
+  <Hero title={t.nav.meetings} backgroundSrc={Background.src} />
+
+  <main class="py-12 md:py-20 xl:py-28 font-body text-[#323232] overflow-hidden">
+    <Container>
+      
+      <section class="mb-20 md:mb-32 reveal-up">
+        <h2 class="font-title fluid-title font-bold uppercase tracking-wider mb-10 leading-[0.85]">
+          {t.meetings.roomCapacities.title}
+        </h2>
+        
+        <div class="max-w-4xl space-y-6 mb-16 fluid-text opacity-90 leading-relaxed">
+          <p>{t.meetings.roomCapacities.text1}</p>
+          <p>{t.meetings.roomCapacities.text2}</p>
+          <p>{t.meetings.roomCapacities.text3}</p>
+        </div>
+
+        <div class="overflow-x-auto pb-4 -mx-4 px-4 md:mx-0 md:px-0">
+          <table class="w-full border-collapse min-w-[600px] md:min-w-full">
+            <thead>
+              <tr class="border-b-2 border-gray-100">
+                <th class="text-left py-6 font-title uppercase tracking-[0.15em] text-sm font-normal opacity-60">{t.meetings.table.headers.rooms}</th>
+                <th class="text-left py-6 font-title uppercase tracking-[0.15em] text-sm font-normal opacity-60">{t.meetings.table.headers.cinema}</th>
+                <th class="text-left py-6 font-title uppercase tracking-[0.15em] text-sm font-normal opacity-60">{t.meetings.table.headers.parliamentary}</th>
+                <th class="text-left py-6 font-title uppercase tracking-[0.15em] text-sm font-normal opacity-60">{t.meetings.table.headers.banquet}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {tableData.map((row) => (
+                <tr class="border-b border-gray-100 hover:bg-gray-50/50 transition-colors">
+                  <td class="py-6 md:py-8 font-semibold text-lg md:text-xl">{row.room}</td>
+                  <td class="py-6 md:py-8 text-gray-600">{row.kino}</td>
+                  <td class="py-6 md:py-8 text-gray-600">{row.parlam}</td>
+                  <td class="py-6 md:py-8 text-gray-600">{row.bankett}</td>
+                 </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+<section class="py-28 lg:py-40 overflow-hidden">
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 lg:gap-28 items-stretch reveal-container">
+
+    <div class="flex items-stretch anim-img-right order-1 lg:order-2">
+      <img 
+        src={techImage.src} 
+        alt={t.meetings.techSection.alt} 
+        class="w-full h-full object-cover rounded-[5px]" 
+      />
+    </div>
+
+    <div class="relative flex items-center anim-text-left order-2 lg:order-1">
+      
+      <div
+        class="absolute inset-0 opacity-0 bg-center bg-cover rounded-2xl anim-grid"
+        style={`
+          background-image: url(${GridBg.src});
+          mask-image: radial-gradient(circle, black 0%, transparent 75%);
+          -webkit-mask-image: radial-gradient(circle, black 0%, transparent 75%);
+          transform: scale(1.1);
+        `}
+      ></div>
+
+      <div class="relative z-10 w-full py-12 px-6 lg:px-8">
+        <div class="space-y-6">
+          
+          <h2 class="font-title text-[24px] md:text-[40px] uppercase leading-tight text-[#323232]">
+            {t.meetings.techSection.title}
+          </h2>
+
+          <div class="space-y-6 font-body text-[15px] md:text-[16px] text-[#323232] leading-relaxed">
+            <p>{t.meetings.techSection.text1}</p>
+            <p>{t.meetings.techSection.text2}</p>
+            <p>{t.meetings.techSection.text3}</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+      <section class="py-28 lg:py-40 overflow-hidden">
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 lg:gap-28 items-stretch reveal-container">
+
+    <!-- IMAGE -->
+    <div class="flex items-stretch order-1 lg:order-1 anim-img-left">
+      <img 
+        src={packageImage.src} 
+        alt={t.meetings.packagesSection.alt} 
+        class="w-full h-full object-cover rounded-[5px]" 
+      />
+    </div>
+
+    <!-- TEXT -->
+    <div class="relative flex items-center order-2 lg:order-2 anim-text-right">
+
+      <!-- GRID BACKGROUND -->
+      <div
+        class="absolute inset-0 opacity-0 bg-center bg-cover rounded-2xl anim-grid"
+        style={`
+          background-image: url(${GridBg.src});
+          mask-image: radial-gradient(circle, black 0%, transparent 75%);
+          -webkit-mask-image: radial-gradient(circle, black 0%, transparent 75%);
+          transform: scale(1.1);
+        `}
+      ></div>
+
+      <div class="relative z-10 w-full py-12 px-6 lg:px-8">
+        <div class="space-y-6">
+
+          <h2 class="font-title text-[24px] md:text-[40px] uppercase leading-tight text-[#323232]">
+            {t.meetings.packagesSection.title}
+          </h2>
+
+          <div class="space-y-6 font-body text-[15px] md:text-[16px] text-[#323232] leading-relaxed">
+            <p>{t.meetings.packagesSection.text1}</p>
+            <p>{t.meetings.packagesSection.text2}</p>
+            <p>{t.meetings.packagesSection.text3}</p>
+          </div>
+
+          <div class="pt-4 anim-btn font-body text-[18px] font-bold border-l-4 border-[#E4A464] pl-4">
+            {receptionLabel}: +49 (0)69 333 222 33
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+    </Container>
+  </main>
+</Layout>
+
+<script>
+  function initReveal() {
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    const revealElements = document.querySelectorAll(
+  '.reveal-up, .reveal-left, .reveal-right, .reveal-container'
+);
+    revealElements.forEach((el) => observer.observe(el));
+  }
+
+  initReveal();
+  document.addEventListener('astro:after-swap', initReveal);
+</script>
+
+<style is:global>
+    .anim-text-left, .anim-text-right, .anim-img-left, .anim-img-right, .anim-btn, .anim-grid {
+  opacity: 0;
+  transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.anim-text-left { transform: translateX(-60px); }
+.anim-img-right { transform: translateX(60px); }
+.anim-img-left  { transform: translateX(-60px); }
+.anim-text-right { transform: translateX(60px); }
+
+.reveal-container.active .anim-grid {
+  opacity: 0.2;
+  transition-delay: 1.2s;
+}
+
+.reveal-container.active .anim-text-left,
+.reveal-container.active .anim-text-right,
+.reveal-container.active .anim-img-left,
+.reveal-container.active .anim-img-right {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+  .font-title { font-family: 'Alumni Sans SC', sans-serif; }
+  .font-body { font-family: 'Lato', sans-serif; }
+
+  .fluid-title {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+  }
+  .fluid-title-small {
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+  }
+
+  .fluid-text {
+    font-size: clamp(1rem, 0.3vw + 0.8rem, 1.125rem);
+  }
+
+  .reveal-up, .reveal-left, .reveal-right {
+    opacity: 0;
+    transition: all 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform, opacity;
+  }
+
+  .reveal-up { transform: translateY(40px); }
+  .reveal-left { transform: translateX(-40px); }
+  .reveal-right { transform: translateX(40px); }
+
+  @media (max-width: 1279px) {
+    .reveal-left, .reveal-right {
+      transform: translateY(30px) translateX(0);
+    }
+  }
+
+  .reveal-up.active,
+  .reveal-left.active,
+  .reveal-right.active {
+    opacity: 1;
+    transform: translate(0, 0);
+  }
+
+  img {
+    will-change: transform;
+  }
+</style>

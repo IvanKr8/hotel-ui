@@ -1,0 +1,180 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import Container from '../components/Container.astro';
+import { getLangFromCookies } from '../utils/lang';
+
+import locationBg from "../assets/images/location-bg.jpg";
+import img1 from "../assets/images/location-bg-1.jpg";
+import img2 from "../assets/images/location-bg-2.jpg";
+import GridBg from "../assets/images/background-grid.jpg";
+
+import de from '../i18n/de.json';
+import en from '../i18n/en.json';
+
+const lang = getLangFromCookies(Astro);
+const t = lang === 'de' ? de : en;
+
+const hotelAddress = "Im Sperber 24, 60388 Frankfurt am Main, Germany";
+const simpleMapUrl = `https://www.google.com/maps?q=${encodeURIComponent(hotelAddress)}&output=embed`;
+---
+
+<Layout>
+  <Hero title={t.nav.location} backgroundSrc={locationBg.src} />
+
+  <main class="py-10 sm:py-14 md:py-16 lg:py-20 xl:py-24 font-body text-[#323232] overflow-hidden">
+    <Container>
+      
+      <section class="py-20 lg:py-28 overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 lg:gap-28 items-stretch reveal-container">
+
+          <div class="flex items-stretch anim-img-left">
+            <img src={img1.src} alt={t.location.exteriorAlt}
+              class="w-full h-full object-cover rounded-[5px]" />
+          </div>
+
+          <div class="relative flex items-center anim-text-right">
+
+            <div class="absolute inset-0 opacity-0 bg-center bg-cover rounded-2xl anim-grid"
+              style={`background-image: url(${GridBg.src});
+              mask-image: radial-gradient(circle, black 0%, transparent 75%);
+              -webkit-mask-image: radial-gradient(circle, black 0%, transparent 75%);
+              transform: scale(1.1);`}>
+            </div>
+
+            <div class="relative z-10 w-full py-12 px-6 lg:px-8 space-y-6">
+              <h2 class="font-title text-[24px] md:text-[40px] uppercase leading-tight">
+                {t.location.locationTitle}
+              </h2>
+
+              <div class="space-y-5 fluid-text">
+                <p>{t.location.locationText}</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <section class="mb-16 md:mb-24 lg:mb-32 reveal-up">
+        <div class="w-full h-[400px] md:h-[550px] bg-gray-100 rounded-sm overflow-hidden shadow-inner">
+          <iframe
+            width="100%"
+            height="100%"
+            style="border:0"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            src={simpleMapUrl}>
+          </iframe>
+        </div>
+        <div class="mt-4 text-center">
+          <a 
+            href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(hotelAddress)}`} 
+            target="_blank" 
+            class="text-sm uppercase tracking-widest font-bold text-[#E4A464] hover:underline"
+          >
+            {t.location.openInGoogleMaps}
+          </a>
+        </div>
+      </section>
+
+      <section class="py-20 lg:py-28 overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 lg:gap-28 items-stretch reveal-container">
+
+          <div class="flex items-stretch anim-img-right order-1 lg:order-2">
+            <img src={img2.src} alt={t.location.parkingAlt}
+              class="w-full h-full object-cover rounded-[5px]" />
+          </div>
+
+          <div class="relative flex items-center anim-text-left order-2 lg:order-1">
+
+            <div class="absolute inset-0 opacity-0 bg-center bg-cover rounded-2xl anim-grid"
+              style={`background-image: url(${GridBg.src});
+              mask-image: radial-gradient(circle, black 0%, transparent 75%);
+              -webkit-mask-image: radial-gradient(circle, black 0%, transparent 75%);
+              transform: scale(1.1);`}>
+            </div>
+
+            <div class="relative z-10 w-full py-12 px-6 lg:px-8 space-y-6">
+              <h2 class="font-title text-[24px] md:text-[40px] uppercase leading-tight">
+                {t.location.parkingTitle}
+              </h2>
+
+              <div class="space-y-5 fluid-text">
+                <p>{t.location.parkingText1}</p>
+                <p>{t.location.parkingText2}</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </Container>
+  </main>
+</Layout>
+
+<script>
+  function initScrollAnimations() {
+    const observer = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    const elements = document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right, .reveal-container');
+    elements.forEach(el => observer.observe(el));
+  }
+
+  initScrollAnimations();
+  document.addEventListener('astro:after-swap', initScrollAnimations);
+</script>
+
+<style is:global>
+  .font-title { font-family: 'Alumni Sans SC', sans-serif; }
+  .font-body { font-family: 'Lato', sans-serif; }
+
+  .fluid-title {
+    font-size: clamp(1.8rem, 2.8vw + 0.6rem, 3.2rem);
+    line-height: 1.05;
+  }
+
+  .fluid-text {
+    font-size: clamp(0.95rem, 0.35vw + 0.85rem, 1.08rem);
+    line-height: 1.65;
+  }
+
+  .reveal-up { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+
+  .reveal-up.visible {
+    opacity: 1;
+    transform: translate(0);
+  }
+
+  .anim-text-left, .anim-text-right, .anim-img-left, .anim-img-right, .anim-grid {
+    opacity: 0;
+    transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .anim-text-left { transform: translateX(-60px); }
+  .anim-img-right { transform: translateX(60px); }
+  .anim-img-left  { transform: translateX(-60px); }
+  .anim-text-right { transform: translateX(60px); }
+
+  .reveal-container.visible .anim-text-left,
+  .reveal-container.visible .anim-text-right,
+  .reveal-container.visible .anim-img-left,
+  .reveal-container.visible .anim-img-right {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  .reveal-container.visible .anim-grid {
+    opacity: 0.2;
+    transition-delay: 1.2s;
+  }
+</style>

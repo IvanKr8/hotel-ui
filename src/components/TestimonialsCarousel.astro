@@ -1,0 +1,124 @@
+---
+import { Swiper, SwiperWrapper, SwiperSlide } from "astro-swiper";
+import Container from './Container.astro';
+import { getLangFromCookies } from '../utils/lang.ts';
+import de from '../i18n/de.json';
+import en from '../i18n/en.json';
+
+const lang = getLangFromCookies(Astro);
+const t = lang === 'de' ? de : en;
+
+const testimonials = t.testimonials;
+---
+
+<section class="py-20 lg:py-28 bg-white overflow-hidden">
+  <Container>
+    <div class="reveal-container flex flex-col items-center">
+      
+      <div class="text-center mb-12 anim-item-fade">
+        <h2 class="font-title text-[32px] md:text-[40px] font-bold text-[#323232] uppercase tracking-widest">
+          {t.testimonialsTitle}
+        </h2>
+      </div>
+
+      <div class="w-full anim-item-fade">
+        <Swiper
+          options={{
+            loop: true,
+            autoHeight: false,
+            autoplay: {
+              delay: 5000,
+              disableOnInteraction: false,
+            },
+            pagination: {
+              el: ".custom-pagination",
+              clickable: true,
+            },
+          }}
+        >
+          <SwiperWrapper>
+            {testimonials.map((item) => (
+              <SwiperSlide class="h-auto">
+                <div class="max-w-3xl mx-auto px-4 md:px-12 text-center h-full flex flex-col justify-center">
+                  <h3 class="font-title text-[24px] md:text-[28px] font-bold text-[#323232]/80 uppercase mb-6 leading-tight">
+                    {item.title}
+                  </h3>
+                  <p class="font-body text-[16px] md:text-[16px] text-[#323232] leading-relaxed mb-6">
+                    "{item.text}"
+                  </p>
+                  <p class="font-body text-[14px] text-[#E4A464] font-bold tracking-wider uppercase">
+                    — {item.author}
+                  </p>
+                </div>
+              </SwiperSlide>
+            ))}
+          </SwiperWrapper>
+        </Swiper>
+      </div>
+
+      <div class="custom-pagination mt-12 anim-item-fade"></div>
+      
+    </div>
+  </Container>
+</section>
+
+<style is:global>
+  .anim-item-fade {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .reveal-container.visible .anim-item-fade {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .reveal-container.visible .anim-item-fade:nth-child(1) {
+    transition-delay: 0.2s;
+  }
+  
+  .reveal-container.visible .anim-item-fade:nth-child(2) {
+    transition-delay: 0.6s;
+  }
+
+  .reveal-container.visible .anim-item-fade:nth-child(3) {
+    transition-delay: 0.9s;
+  }
+
+  .font-title { font-family: 'Alumni Sans SC', sans-serif; }
+  .font-body { font-family: 'Lato', sans-serif; }
+
+  .custom-pagination {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center;
+    gap: 10px;
+    width: 100% !important;
+    position: relative !important;
+  }
+  
+  .custom-pagination .swiper-pagination-bullet {
+    width: 10px;
+    height: 10px;
+    background-color: #323232;
+    opacity: 0.2;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+  
+  .custom-pagination .swiper-pagination-bullet-active {
+    background-color: #E4A464;
+    opacity: 1;
+    width: 25px;
+    border-radius: 5px;
+  }
+
+  .swiper-slide {
+    height: auto !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+</style>

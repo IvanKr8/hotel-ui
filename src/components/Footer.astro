@@ -1,0 +1,86 @@
+---
+import logoWhite from "../assets/logo-white.svg";
+import Container from "./Container.astro";
+import { getLangFromCookies } from '../utils/lang.ts';
+import de from '../i18n/de.json';
+import en from '../i18n/en.json';
+
+import emailIcon from "../assets/networks/email.svg";
+import locationIcon from "../assets/networks/location.svg";
+import facebookIcon from "../assets/networks/facebook.svg";
+import phoneIcon from "../assets/networks/phone.svg";
+
+const lang = getLangFromCookies(Astro);
+const t = lang === 'de' ? de : en;
+
+const currentYear = new Date().getFullYear();
+
+const navLinks = [
+  { name: t.nav.rooms, href: "/rooms" },
+  { name: t.nav.meetings, href: "/meetings" },
+  { name: t.nav.leisure, href: "/leisure-activities" },
+  { name: t.nav.location, href: "/location" },
+  { name: t.nav.gallery, href: "/gallery" },
+  { name: t.nav.jobs, href: "/jobs" },
+];
+
+const contactInfo = [
+  { icon: emailIcon, text: "info@schoene-aussicht.de", href: "mailto:info@schoene-aussicht.de" },
+  { icon: locationIcon, text: "Im Sperber 24, 60388 Frankfurt am Main", href: "https://maps.google.com/?q=Im+Sperber+24,+60388+Frankfurt+am+Main" },
+  { icon: facebookIcon, text: "Schöne Aussicht Hotel", href: "https://www.facebook.com/schoeneaussichtfrankfurt/" },
+  { icon: phoneIcon, text: "+49 69 333 222 33", href: "tel:+496933322233" },
+];
+---
+
+<footer class="bg-[#B38659] text-white pt-12 pb-6 font-body relative">
+  <Container>
+    <div class="flex flex-col md:grid md:grid-cols-12 gap-10 md:gap-8 items-start">
+      
+      <div class="md:col-span-3 flex justify-center md:justify-start w-full">
+        <a href="/" class="block w-40 md:w-48">
+          <img src={logoWhite.src} alt="Hotel Schöne Aussicht" class="w-full h-auto" />
+        </a>
+      </div>
+
+<div class="md:col-span-4">
+  <div class="grid grid-cols-1 min-[380px]:grid-cols-2 gap-x-10 gap-y-5 text-left">
+    {navLinks.map((link) => (
+      <a href={link.href} class="text-[15px] hover:underline decoration-1 underline-offset-4">
+        {link.name}
+      </a>
+    ))}
+  </div>
+</div>
+
+      <div class="md:col-span-5 w-full flex flex-col gap-y-4">
+        {contactInfo.map((item) => (
+          <a href={item.href} class="flex items-start gap-3 text-sm sm:text-base hover:opacity-80 transition-opacity group">
+            <img src={item.icon.src} alt="" class="w-5 h-5 mt-0.5 shrink-0" />
+            <span class="break-words">{item.text}</span>
+          </a>
+        ))}
+      </div>
+
+    </div>
+
+    <div class="mt-12 pt-6 border-t border-white/20 flex flex-col md:flex-row justify-between items-center gap-4 text-[11px] sm:text-xs opacity-80 text-center md:text-left">
+      <p>{currentYear} © Hotel Schöne Aussicht</p>
+
+      <div class="flex items-center gap-4">
+        <a href="/impressum" class="hover:underline">{t.footer.impressum}</a>
+        <span class="opacity-40">|</span>
+        <a href="/policies" class="hover:underline">{t.footer.datenschutz}</a>
+      </div>
+    </div>
+  </Container>
+</footer>
+
+<style>
+  footer {
+    font-family: 'Lato', sans-serif;
+  }
+  .break-words {
+    word-break: break-word;
+    overflow-wrap: anywhere;
+  }
+</style>

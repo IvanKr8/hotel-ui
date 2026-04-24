@@ -1,0 +1,39 @@
+---
+export interface Props {
+  as?: 'div' | 'section';
+  class?: string;
+}
+
+const { as: Tag = 'div', class: className = '' } = Astro.props;
+---
+
+<Tag class={`w-full ${className}`}>
+  <div class="container-content">
+    <slot />
+  </div>
+</Tag>
+
+<style>
+  .container-content {
+    width: 85%;
+    max-width: 1632px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  @media (min-width: 640px) {
+    .container-content {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .container-content {
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+  }
+</style>

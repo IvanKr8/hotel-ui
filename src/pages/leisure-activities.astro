@@ -1,0 +1,227 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import Container from '../components/Container.astro';
+import { getLangFromCookies } from '../utils/lang';
+
+import heroBg from "../assets/images/leisure-hero.jpg"; 
+import cultureImg from "../assets/images/culture.jpg";
+import fitnessImg from "../assets/images/fitness.jpg";
+import natureImg from "../assets/images/nature.jpg";
+import historyImg from "../assets/images/history-old.jpg";
+
+import GridBg from "../assets/images/background-grid.jpg";
+
+import de from '../i18n/de.json';
+import en from '../i18n/en.json';
+import MainButton from '../components/MainButton.astro';
+
+const lang = getLangFromCookies(Astro);
+const t = lang === 'de' ? de : en;
+---
+
+<Layout>
+  <Hero title={t.nav.leisure} backgroundSrc={heroBg.src} />
+
+  <main class="py-10 sm:py-14 md:py-16 lg:py-20 xl:py-24 font-body text-[#323232] overflow-hidden">
+    <Container>
+
+      <section class="mb-14 md:mb-20 lg:mb-24 reveal-up">
+        <div class="max-w-[700px] space-y-5 fluid-text opacity-90">
+          <p>{t.leisure.intro.text1}</p>
+          <p>{t.leisure.intro.text2}</p>
+        </div>
+      </section>
+
+      <section class="py-20 lg:py-28 overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 lg:gap-28 items-stretch reveal-container">
+
+          <div class="flex items-stretch anim-img-right order-1 lg:order-2">
+            <img src={cultureImg.src} alt={t.leisure.culture.alt} class="w-full h-full object-cover rounded-[5px]" />
+          </div>
+
+          <div class="relative flex items-center anim-text-left order-2 lg:order-1">
+            <div class="absolute inset-0 opacity-0 bg-center bg-cover rounded-2xl anim-grid"
+              style={`background-image: url(${GridBg.src});
+              mask-image: radial-gradient(circle, black 0%, transparent 75%);
+              -webkit-mask-image: radial-gradient(circle, black 0%, transparent 75%);
+              transform: scale(1.1);`}>
+            </div>
+
+            <div class="relative z-10 w-full py-12 px-6 lg:px-8 space-y-6">
+              <h2 class="font-title text-[24px] md:text-[40px] uppercase leading-tight">
+                {t.leisure.culture.title}
+              </h2>
+
+              <div class="space-y-5 fluid-text">
+                <p>{t.leisure.culture.text1}</p>
+                <p>{t.leisure.culture.text2}</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="py-20 lg:py-28 overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 lg:gap-28 items-stretch reveal-container">
+
+          <div class="flex items-stretch anim-img-left">
+            <img src={fitnessImg.src} alt={t.leisure.fitness.alt} class="w-full h-full object-cover rounded-[5px]" />
+          </div>
+
+          <div class="relative flex items-center anim-text-right">
+            <div class="absolute inset-0 opacity-0 bg-center bg-cover rounded-2xl anim-grid"
+              style={`background-image: url(${GridBg.src});
+              mask-image: radial-gradient(circle, black 0%, transparent 75%);
+              -webkit-mask-image: radial-gradient(circle, black 0%, transparent 75%);
+              transform: scale(1.1);`}>
+            </div>
+
+            <div class="relative z-10 w-full py-12 px-6 lg:px-8 space-y-6">
+              <h2 class="font-title text-[24px] md:text-[40px] uppercase leading-tight">
+                {t.leisure.fitness.title}
+              </h2>
+
+              <p class="fluid-text">{t.leisure.fitness.text1}</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="py-20 lg:py-28 overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 lg:gap-28 items-stretch reveal-container">
+
+          <div class="flex items-stretch anim-img-right order-1 lg:order-2">
+            <img src={natureImg.src} alt={t.leisure.nature.alt} class="w-full h-full object-cover rounded-[5px]" />
+          </div>
+
+          <div class="relative flex items-center anim-text-left order-2 lg:order-1">
+
+            <div class="absolute inset-0 opacity-0 bg-center bg-cover rounded-2xl anim-grid pointer-events-none"
+              style={`background-image: url(${GridBg.src});
+              mask-image: radial-gradient(circle, black 0%, transparent 75%);
+              -webkit-mask-image: radial-gradient(circle, black 0%, transparent 75%);
+              transform: scale(1.1);`}>
+            </div>
+
+            <div class="relative z-10 w-full py-12 px-6 lg:px-8 space-y-6">
+              <h2 class="font-title text-[24px] md:text-[40px] uppercase leading-tight">
+                {t.leisure.nature.title}
+              </h2>
+
+              <div class="space-y-4 fluid-text">
+                <p>{t.leisure.nature.text1}</p>
+                <p>{t.leisure.nature.text2}</p>
+                <p>{t.leisure.nature.text3}</p>
+                <p>{t.leisure.nature.text4}</p>
+
+                <div class="pt-4">
+                  <MainButton href="https://frankfurt-tipp.de" text={t.leisure.nature.moreInfo} />
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <section class="py-20 lg:py-28 overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 lg:gap-28 items-stretch reveal-container">
+
+          <div class="flex items-stretch anim-img-left">
+            <img src={historyImg.src} alt={t.leisure.history.alt} class="w-full h-full object-cover rounded-[5px]" />
+          </div>
+
+          <div class="relative flex items-center anim-text-right">
+            <div class="absolute inset-0 opacity-0 bg-center bg-cover rounded-2xl anim-grid"
+              style={`background-image: url(${GridBg.src});
+              mask-image: radial-gradient(circle, black 0%, transparent 75%);
+              -webkit-mask-image: radial-gradient(circle, black 0%, transparent 75%);
+              transform: scale(1.1);`}>
+            </div>
+
+            <div class="relative z-10 w-full py-12 px-6 lg:px-8 space-y-6">
+              <h2 class="font-title text-[24px] md:text-[40px] uppercase leading-tight">
+                {t.leisure.history.title}
+              </h2>
+
+              <div class="space-y-5 fluid-text">
+                <p>{t.leisure.history.text1}</p>
+                <p>{t.leisure.history.text2}</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </Container>
+  </main>
+</Layout>
+
+<script>
+  function initScrollAnimations() {
+    const observer = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    const elements = document.querySelectorAll(
+      '.reveal-up, .reveal-left, .reveal-right, .reveal-container'
+    );
+    elements.forEach(el => observer.observe(el));
+  }
+
+  initScrollAnimations();
+  document.addEventListener('astro:page-load', initScrollAnimations);
+  document.addEventListener('astro:after-swap', initScrollAnimations);
+</script>
+
+<style is:global>
+  .reveal-up,
+  .reveal-left,
+  .reveal-right {
+    opacity: 0;
+    transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .reveal-up { transform: translateY(40px); }
+  .reveal-left { transform: translateX(-40px); }
+  .reveal-right { transform: translateX(40px); }
+
+  .reveal-up.visible,
+  .reveal-left.visible,
+  .reveal-right.visible {
+    opacity: 1;
+    transform: translate(0);
+  }
+
+  .anim-text-left, .anim-text-right, .anim-img-left, .anim-img-right, .anim-grid {
+    opacity: 0;
+    transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .anim-text-left { transform: translateX(-60px); }
+  .anim-img-right { transform: translateX(60px); }
+  .anim-img-left  { transform: translateX(-60px); }
+  .anim-text-right { transform: translateX(60px); }
+
+  .reveal-container.visible .anim-text-left,
+  .reveal-container.visible .anim-text-right,
+  .reveal-container.visible .anim-img-left,
+  .reveal-container.visible .anim-img-right {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  .reveal-container.visible .anim-grid {
+    opacity: 0.2;
+    transition-delay: 1.2s;
+  }
+</style>

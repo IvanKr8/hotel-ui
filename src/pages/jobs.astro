@@ -1,0 +1,208 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import Container from '../components/Container.astro';
+import { getLangFromCookies } from '../utils/lang';
+
+import jobBg from "../assets/images/job-bg.jpg";
+
+import de from '../i18n/de.json';
+import en from '../i18n/en.json';
+
+const lang = getLangFromCookies(Astro);
+const t = lang === 'de' ? de : en;
+
+const jobs = [
+  {
+    title: t.jobs.frontOffice.title,
+    speaksForYou: t.jobs.frontOffice.speaksForYou,
+    tasks: t.jobs.frontOffice.tasks,
+    finalText: t.jobs.frontOffice.finalText
+  },
+  {
+    title: t.jobs.receptionist.title,
+    speaksForYou: t.jobs.receptionist.speaksForYou,
+    tasks: t.jobs.receptionist.tasks,
+    finalText: t.jobs.receptionist.finalText
+  }
+];
+
+const speaksForUs = t.jobs.speaksForUs;
+---
+
+<Layout>
+  <Hero title={t.nav.jobs} backgroundSrc={jobBg.src} />
+
+  <main class="py-14 md:py-24 font-body text-[#323232] job-page">
+    <Container>
+      <div class="max-w-5xl mx-auto text-center mb-16 md:mb-20 reveal-up">
+        <p class="text-sm md:text-base leading-relaxed opacity-90">
+          {t.jobs.intro.text1}
+        </p>
+        <p class="mt-5 md:mt-6 font-bold text-base md:text-lg">
+          {t.jobs.intro.text2}
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-14 md:gap-16 items-center mb-24 md:mb-32 max-w-4xl mx-auto">
+        {jobs.map((job, index) => (
+          <div class="w-full">
+            <div class="w-full flex flex-col items-center text-center reveal-up">
+              
+              {index === 1 && (
+                <div class="mb-10 md:mb-12 w-full">
+                  <div class="flex items-center justify-center gap-4 mb-6 md:mb-8">
+                    <div class="h-px bg-gradient-to-r from-transparent via-[#E4A464] to-transparent flex-1"></div>
+                    <div class="w-2 h-2 bg-[#E4A464] rounded-full"></div>
+                    <div class="h-px bg-gradient-to-r from-transparent via-[#E4A464] to-transparent flex-1"></div>
+                  </div>
+                  <div class="bg-[#E4A464]/5 py-2.5 md:py-3 px-5 md:px-6 rounded-full inline-block">
+                    <span class="text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] text-[#E4A464]">
+                      {t.jobs.currentPosition}
+                    </span>
+                  </div>
+                </div>
+              )}
+
+              <h2 class={`font-title text-2xl sm:text-3xl md:text-5xl font-bold tracking-wider mb-10 md:mb-12 leading-tight uppercase ${index === 1 ? 'text-[#E4A464]' : ''}`}>
+                {job.title}
+              </h2>
+
+              <div class="space-y-10 md:space-y-12 flex-grow w-full max-w-2xl">
+                
+                <div>
+                  <h3 class="text-xs sm:text-sm font-bold uppercase tracking-[0.1em] mb-3 md:mb-4 text-[#323232]">
+                    {t.jobs.speaksForYouTitle}
+                  </h3>
+                  <ul class="space-y-1.5 sm:space-y-2 text-xs sm:text-sm leading-relaxed text-left max-w-md mx-auto">
+                    {job.speaksForYou.map((item) => (
+                      <li class="flex items-start gap-2">
+                        <span class="text-[#E4A464] mt-0.5 flex-shrink-0">•</span>
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div>
+                  <h3 class="text-xs sm:text-sm font-bold uppercase tracking-[0.1em] mb-3 md:mb-4 text-[#323232]">
+                    {t.jobs.tasksTitle}
+                  </h3>
+                  <ul class="space-y-1.5 sm:space-y-2 text-xs sm:text-sm leading-relaxed text-left max-w-md mx-auto">
+                    {job.tasks.map((item) => (
+                      <li class="flex items-start gap-2">
+                        <span class="text-[#E4A464] mt-0.5 flex-shrink-0">•</span>
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div>
+                  <h3 class="text-xs sm:text-sm font-bold uppercase tracking-[0.1em] mb-3 md:mb-4 text-[#323232]">
+                    {t.jobs.speaksForUsTitle}
+                  </h3>
+                  <ul class="space-y-1.5 sm:space-y-2 text-xs sm:text-sm leading-relaxed text-left max-w-md mx-auto">
+                    {speaksForUs.map((item) => (
+                      <li class="flex items-start gap-2">
+                        <span class="text-[#E4A464] mt-0.5 flex-shrink-0">•</span>
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+              </div>
+
+              <div class="mt-10 md:mt-12 pt-6 md:pt-8 text-[12px] sm:text-[13px] leading-relaxed border-t border-gray-100 w-full">
+                <p class="mb-4 opacity-80">{job.finalText}</p>
+                <p class="font-bold uppercase tracking-widest mb-1">{t.jobs.hotelName}</p>
+                <p class="opacity-70 mb-4">{t.jobs.address}</p>
+
+                <div class="flex flex-col space-y-1 items-center text-xs sm:text-sm">
+                  <p>
+                    <span class="font-bold">{t.jobs.emailLabel}:</span>
+                    <a href="mailto:job@schoene-aussicht.de" class="text-[#E4A464] font-bold hover:underline">
+                      job@schoene-aussicht.de
+                    </a>
+                  </p>
+                  <p>
+                    <span class="font-bold">{t.jobs.internetLabel}:</span>
+                    <a href="https://www.schoene-aussicht.de" target="_blank" class="text-[#E4A464] font-bold hover:underline">
+                      www.schoene-aussicht.de
+                    </a>
+                  </p>
+                </div>
+              </div>
+
+            </div>
+
+            {index < jobs.length - 1 && (
+              <div class="my-12 md:my-16 flex justify-center">
+                <div class="w-px h-14 md:h-16 bg-gradient-to-b from-transparent via-gray-300 to-transparent"></div>
+              </div>
+            )}
+          </div>
+        ))}
+      </div>
+
+      <div class="max-w-4xl mx-auto text-center reveal-up border-t border-gray-100 pt-16 md:pt-20">
+        <h2 class="font-title text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold uppercase tracking-[0.15em] mb-8 md:mb-10">
+          {t.jobs.initiative.title}
+        </h2>
+
+        <div class="space-y-4 md:space-y-6 text-sm md:text-base leading-relaxed opacity-90 mb-10 md:mb-12 max-w-3xl mx-auto">
+          <p>{t.jobs.initiative.text1}</p>
+          <p>{t.jobs.initiative.text2}</p>
+        </div>
+
+        <div class="flex flex-col items-center">
+          <a href="mailto:job@schoene-aussicht.de" class="group flex flex-col items-center no-underline">
+            <span class="text-[10px] md:text-xs uppercase tracking-[0.3em] font-bold text-[#323232] mb-2">
+              {t.jobs.initiative.emailLabel}
+            </span>
+            <p class="text-xs md:text-sm opacity-60">{t.jobs.initiative.sendTo}</p>
+            <p class="text-base md:text-lg font-bold text-[#E4A464] hover:underline mt-1">
+              job@schoene-aussicht.de
+            </p>
+          </a>
+        </div>
+      </div>
+
+    </Container>
+  </main>
+</Layout>
+
+<script>
+  function initReveal() {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal-up').forEach((el) => observer.observe(el));
+  }
+
+  initReveal();
+  document.addEventListener('astro:after-swap', initReveal);
+</script>
+
+<style is:global>
+  .font-title { font-family: 'Alumni Sans SC', sans-serif; }
+  .font-body { font-family: 'Lato', sans-serif; }
+
+  .reveal-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .reveal-up.active {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>

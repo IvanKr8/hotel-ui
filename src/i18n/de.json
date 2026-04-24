@@ -1,0 +1,479 @@
+{
+  "nav": {
+    "rooms": "Zimmer",
+    "meetings": "Tagungen",
+    "leisure": "Freizeitangebote",
+    "location": "Lage",
+    "gallery": "Galerie",
+    "jobs": "Jobs"
+  },
+  "view": "Ansehen",
+  "buttons": {
+    "bookNow": "JETZT BUCHEN",
+    "ourRooms": "Unsere Zimmer",
+    "bookNowBtn": "Jetzt buchen"
+  },
+  "home": {
+    "subtitle": "Ihr Rückzugsort in Frankfurt",
+    "heroTitle": "SCHÖNE AUSSICHT",
+    "heroHotel": "HOTEL",
+    "section1Title": "Hier verbindet sich das jahrhunderte alte Holz mit der Moderne.",
+    "section1Highlight": "Moderne",
+    "section1Text": "Ruhig, zentral und mit einem Blick, der entschleunigt. Bei uns finden Sie das perfekte Zusammenspiel aus Geschichte, Komfort und Frankfurter Lebensart.",
+    "section2Title": "Wohlfühlambiente mit dem Flair der Geschichte.",
+    "section2Highlight": "Wohlfühlambiente",
+    "section2Text": "Altes Holz, hohe Räume und eine Atmosphäre, die von Handwerk und Beständigkeit erzählt. Bei uns spüren Sie die Wärme vergangener Zeiten – ganz ohne Verzicht auf modernen Komfort."
+  },
+  "stats": {
+    "rooms": "INDIVIDUELLE ZIMMER",
+    "rating": "KUNDENBEWERTUNG",
+    "years": "JAHRE",
+    "guests": "JAHRLICHE GÄSTE"
+  },
+  "promo": {
+    "text": "Direkt buchen lohnt sich. Nutzen Sie den Promotionscode 'DIREKT', um 5% zusätzlich auf alle Reservierungen zu erhalten"
+  },
+  "roomsSection": {
+    "rooms": [
+      {
+        "title": "Komfort-Kategorie",
+        "description": "Die Zimmer der Komfort-Kategorie bieten auf 17m bis 19m mit einem großen TV, W-LAN und...",
+        "linkText": "Mehr Info..."
+      },
+      {
+        "title": "Skyline-Suite",
+        "extraText": "Für Einzigartige Anlässe",
+        "description": "Einzigartige Anlässe verdienen eine einzigartige Umgebung. Es ist also selbstverständlich, dass unsere Skyline-Suite über eine...",
+        "linkText": "Mehr Info..."
+      },
+      {
+        "title": "Business-Zimmer",
+        "extraText": "Komfortable Doppelzimmer-Ausstattung",
+        "description": "Die Zimmer der Business-Kategorie bieten eine komfortable Doppelzimmer-Ausstattung auf ca. 28 qm. Dank großem Schreibtisch...",
+        "linkText": "Mehr Info..."
+      }
+    ],
+    "button": "Alle Zimmer & Suites"
+  },
+  "restaurant": {
+    "strengthsTitle": "UNSERE STÄRKEN",
+    "strengths": [
+      "Durchgehend warme Küche",
+      "100 Plätze Innen, 80 Plätze Außen",
+      "Feste & Feiern möglich",
+      "Gutscheine erhältlich"
+    ],
+    "hoursTitle": "ÖFFNUNGSZEITEN",
+    "hours": [
+      "DI-SO: 12:00–22:00",
+      "MONTAG: RUHETAG"
+    ],
+    "button": "MEHR ERFAHREN"
+  },
+  
+  "testimonialsTitle": "SO BEWERTEN UNS UNSERE KUNDEN",
+  "testimonials": [
+    {
+      "title": "Entspannend und eine schöne Außenanlage!",
+      "text": "Wir waren hier übers Wochenende und haben die große Terrasse als sehr entspannend empfunden. Das Personal war sehr freundlich, die Zimmer sauber und das Frühstücksbüfett reichhaltig. Das Hotel verfügt über eine sehr schöne Außenanlage. Werden gern wiederkommen.",
+      "author": "K.B. aus Berlin"
+    },
+    {
+      "title": "Komfortabel & entspannend",
+      "text": "Das Zimmer war wirklich schön, das Personal sehr nett und das Frühstück gut. Und natürlich ist die Aussicht sehr schön.",
+      "author": "T.V. aus Hamburg"
+    }
+  ],
+    "zimmer": {
+    "title": "ZIMMER",
+    "description": "Unsere Gäste haben die Wahl zwischen verschiedenen Zimmerkategorien bis hin zu Serviced-Business-Apartments. Von unserer herrlichen Dachterrasse und von vielen Zimmern aus genießt man einen herrlichen Blick auf das Maintal und die Frankfurter Skyline. Ein ganz besonderes Frankfurt-Feeling. Unsere Zimmer sind individuell eingerichtet und verfügen allesamt über TV, Duschbad, Föhn, Telefon, Safe und einen Schreibtisch. Kostenfreier W-Lan-Zugriff ist vorhanden. Sie übernachten in Boxspring King Size oder Queen Size Betten. Einige Business-Zimmer sind mit einer Kochnische und Kühlschrank ausgestattet. Familien bieten wir Zimmer mit Verbindungstür an.",
+    "amenitiesTitle": "AUSSTATTUNG",
+    "amenitiesText": "Alle Zimmer verfügen über TV, Duschbad, Föhn, Telefon, Safe und einen Schreibtisch.",
+    "rooms": {
+      "comfort": {
+        "title": "KOMFORT KATEGORIE",
+        "description": "Die Zimmer der Komfort-Kategorie bieten auf 17qm bis 19qm mit einem großen TV, W-LAN und Telefon, Nespresso-Maschine sowie Bad mit Dusche/WC / Föhn angenehmes 3 Sterne-Ambiente. Alle Komfort-Zimmer wurden 2014  aufwändig renoviert und mit viel Gespür für eine angenehme, moderne Raumatmosphäre eingerichtet. Sie sind bequem mit dem Aufzug zu erreichen und bieten einen herrlichen Blick über die Felder und Wiesen des Maintals sowie auf die Frankfurter Skyline.",
+        "buttonText": "WEITERE INFOS"
+      },
+      "business": {
+        "title": "BUSINESS ZIMMER",
+        "description": "Die Zimmer der Business-Kategorie bieten eine komfortable Doppelzimmer-Ausstattung auf ca. 28 qm. Dank großem Schreibtisch kann hier entspannt gearbeitet werden. Die Zimmer verfügen über Nespresso-Maschine, TV, W-LAN, teilw. LAN, Telefon, Bad mit Dusche, Badewanne, WC, Föhn  sowie zum Teil Küchenzeile inklusive Kühlschrank. Ein Teil der Zimmer kann über eine Verbindungstür mit einem weiteren Zimmer verbunden werden. \nUnsere Business-Zimmer befinden sich überwiegend im Souterrain, das über das Treppenhaus zu erreichen ist und bieten einen herrlichen Blick über die Felder und Wiesen des Maintals.",
+        "buttonText": "WEITERE INFOS"
+      },
+      "skyline": {
+        "title": "SKYLINE SUITE",
+        "description": "Einzigartige Anlässe verdienen eine einzigartige Umgebung. Es ist also selbstverständlich, dass unsere Skyline-Suite über eine gehobene Ausstattung und besonderes Flair verfügt. Auf etwa 45 qm finden Sie ein wunderschönes Ambiente für außergewöhnliche Momente.\nZur komfortablen, modernen Ausstattung gehören ein begehbarer Kleiderschrank, ein großzügiges Bad mit Regenwalddusche und Badewanne und ein Himmelbett, auf dem Sie wie auf Wolke 7 schweben. Vom Schreibtisch aus können Sie auf die Frankfurter Skyline blicken. Entspannen Sie sich bei einem Kaffee aus der Espressomaschine in Ihrer Suite auf dem gemütlichen Sofa und genießen Sie den Blick aus den Panoramafenstern auf das wunderschöne Maintal.",
+        "buttonText": "WEITERE INFOS"
+      },
+      "longstay": {
+        "title": "LONG STAY APARTMENTS",
+        "description": "Langzeitgäste wohnen im Hotel Schöne Aussicht komfortabel in wunderschönen Apartments. Sie wurden 2016 aufwändig renoviert und geschmackvoll mit hochwertigen, stylischen Möbeln italienischer Designer ausgestattet. Das perfekte Domizil für Menschen, die sich in Frankfurt neu orientieren möchten oder für einen befristeten Projekteinsatz vor Ort sind. \n\nDie Apartments (72 qm/ 100 qm) liegen im Erdgeschoss unseres am Hang gelegenen Hauses. Riesige Panoramafenster eröffnen einen unverstellten Blick Frankfurt – vor allem in den Abendstunden, wenn Skyline und City erleuchtet sind, ist das ein Hochgenuss. \n\nIm großzügigen Wohnbereich befinden sich ein bequemes Sofa, Couchtisch, Flatscreen-TV. An die komplett ausgestattete offene Küche grenzt der Essbereich. Das separate Schlafzimmer verfügt über ein Doppelbett und Einbauschränke, das helle, neu sanierte Bad mit Tageslicht über Badewanne und Dusche. Fußbodenheizung, W-LAN, regelmäßige Reinigung, Bereitstellung von Bettwäsche und Handtüchern sowie auf Wunsch Wäsche-Service sind weitere Annehmlichkeiten, die Ihnen hier geboten werden. \n\nDiese Appartments sind ausschließlich längerfristigen Gästen vorbehalten. Für Einzelheiten rufen Sie uns bitte an oder laden Sie die Business Apartments Broschüre herunter.",
+        "buttonText": "WEITERE INFOS"
+      }
+    },
+    "amenities": {
+      "breakfast": "FRÜHSTÜCK",
+      "wifi": "WLAN",
+      "tv": "SMART-TV",
+      "key": "E-KEY",
+      "shower": "DUSCHE",
+      "mini_bar": "MINI-BAR",
+      "bathtub": "BADEWANNE",
+      "coffee_maker": "KAFFEEMASCHINE",
+      "hair_dryer": "HAARTROCKNER",
+      "laundry_service": "WÄSCHESERVICE"
+    }
+  },
+  "meetings": {
+  "roomCapacities": {
+    "title": "Raumkapazitäten",
+    "text1": "Unsere Tagungsräume sind zwischen 30 qm und 100 qm groß und damit geeignet für kleinere Arbeitsgruppen und für Gruppen von bis zu 75 Personen.",
+    "text2": "Alle Seminar- und Tagungsräume verfügen über Tageslicht und werden mit der von Ihnen gewünschten Tagungstechnik bestückt. Jeder Raum schließt direkt an eine Terrasse an.",
+    "text3": "Bei gutem Wetter können Sie auch ungestört auf unserer großzügigen Dachterrasse arbeiten."
+  },
+  
+"table": {
+    "headers": {
+      "rooms": "Räume",
+      "cinema": "Kinobestuhlung",
+      "parliamentary": "Parlamentarisch / Tischreihen",
+      "banquet": "Bankett / Runde Tische"
+    },
+    "rows": [
+      {
+        "cinema": "80 Personen",
+        "parliamentary": "39 Personen",
+        "banquet": "70 Personen"
+      },
+      {
+        "cinema": "35 Personen",
+        "parliamentary": "18 Personen",
+        "banquet": "32 Personen"
+      },
+      {
+        "cinema": "20 Personen",
+        "parliamentary": "10 Personen",
+        "banquet": "20 Personen"
+      }
+    ]
+  },
+  "techSection": {
+    "title": "Technische Ausstattung und Serviceleistungen",
+    "text1": "Für Ihren Tagungsraum steht moderne Konferenztechnik zur Verfügung. Im Rahmen einer Tagungspauschale statten wir Ihren Seminarraum auf Wunsch mit Beamer, Overheadprojektor, Leinwand, Flipchart, Pinnwand, Rednerpult, Moderatorenkoffer, Schreibblocks, Kugelschreiber etc. aus. ISDN-Anschluss und Wireless-Lan sind vorhanden.",
+    "text2": "Gern unterstützen wir mit Sekretariatsleistungen wie Kopierservice einen reibungslosen Ablauf Ihrer Veranstaltung.",
+    "text3": "Sollten Sie zusätzliche Konferenztechnik benötigen, oder nur einzelne Geräte unabhängig von einer Tagungspauschale nutzen wollen, stellen wir Ihnen diese gern zur Verfügung.",
+    "alt": "Technische Ausstattung"
+  },
+  "packagesSection": {
+    "title": "Tagungspauschalen & Preisanfrage",
+    "text1": "Jede Tagung wird von unserem Veranstaltungsservice vorbereitet und begleitet. Neben der gewünschten Tagungsausstattung bieten wir verschiedene Tagungspauschalen, so dass Sie den ganzen Tag und bis in den Abend hinein bestens versorgt sind.",
+    "text2": "Gerne berücksichtigen wir besondere Ernährungswünsche und natürlich unterbreiten wir Ihnen ein individuelles Angebot.",
+    "text3": "Für eine preisliche Orientierung nehmen Sie gerne Kontakt mit uns auf.",
+    "button": "Jetzt anfragen",
+    "alt": "Tagungspauschalen"
+  }
+},
+"leisure": {
+  "intro": {
+    "text1": "In Frankfurt schließen sich eine ruhige Lage und ein kurzer Weg mitten in die City nicht aus. Von der Schönen Aussicht aus ist man schnell mit dem Auto oder mit öffentlichen Verkehrsmitteln in der Innenstadt, am Airport, am Hauptbahnhof, im Bankenviertel und kann jederzeit in Frankfurts Kultur- und Veranstaltungsprogramm abtauchen.",
+    "text2": "Aber auch das Kontrastprogramm ist attraktiv: Unser Hotel liegt im Stadtteil Bergen-Enkheim am Rand des Frankfurter Grüngürtels mit herrlichen Obstwiesen und Wäldern. Wer möchte, kann hier im Stadtteil Bergen ein Stück historisches Frankfurt erleben, das einen liebenswerten provinziellen Charakter bewahrt hat."
+  },
+  "culture": {
+    "title": "Bergener Kultur- & Stadtgeschichte",
+    "text1": "Nahe der Schönen Aussicht befindet sich die Nikolauskapelle (1524), in der heute regelmäßig Kulturveranstaltungen und Festlichkeiten stattfinden. Bei einem Spaziergang durch Bergen entdeckt man historische Bauwerke.",
+    "text2": "Besonders schön ist das gotische Rathaus, das seit 1300 besteht und heute das Heimatmuseum beheimatet. Sehenswert sind neben dem spätgotischen Wehrturm, der 1472 zusammen mit der Berger Stadtmauer errichtet wurden, auch die vielen gut erhaltenen Fachwerkhäuser.",
+    "alt": "Bergener Kultur"
+  },
+  "fitness": {
+    "title": "Fitness & Wellness",
+    "text1": "Das Riedbad, ein modernes Frei- und Hallenbad mit großer Saunalandschaft und Fitnessstudio ist mit dem Auto nur eine Minute vom Hotel entfernt.",
+    "alt": "Fitness & Wellness"
+  },
+  "nature": {
+    "title": "Natur & Bewegung",
+    "text1": "Die Schöne Aussicht liegt inmitten des Frankfurter Grüngürtels, mit über 80 Quadratkilometern unser wichtigstes Naherholungsgebiet. Perfekt für Radfahrer, Läufer und Spaziergänger, die eine abwechslungsreiche Natur mit Obstwiesen, Auen- und Hügellandschaften, Dünen und Weiher erleben möchten.",
+    "text2": "Der Grüngürtel-Radrundweg führt auf 62,5 Kilometern einmal rund um das Zentrum von Frankfurt herum – von unserem Haus aus sind es nur 300 Meter bis zum Grüngürtel-Pfad.",
+    "text3": "Unmittelbar neben der Schönen Aussicht am Bergener Hang liegen Streuobstwiesen, die vielen Tier- und Pflanzenarten Lebensraum bieten. Im Sommer dienen bunt blühende Glatthaferwiesen vielen Vogelarten wie Nachtigall, Grünspecht und Gartenrotschwanz als Brutstätte.",
+    "text4": "Die Regionalparkroute ist Teil des historischen Handelsweges VIA REGIA zwischen Frankfurt und Leipzig. Einen Besuch wert ist der „Entrée Hohe Straße“ – von hier gehen die Blicke weit ins Umland hinein.",
+    "moreInfo": "Weitere Infos",
+    "alt": "Natur & Bewegung"
+  },
+  "history": {
+    "title": "Historisches",
+    "text1": "Seit den Zeiten Goethes (*1759-1832) – sicher einer der prominentesten Besucher unseres Traditionshauses – ist die schöne Aussicht ein beliebtes Ausflugsziel für Menschen aus der Region und eine geschätzte Adresse von Gästen aus aller Welt.",
+    "text2": "Freundlicher Service, gute Küche, die wunderbare Lage und das angenehme Ambiente sorgen dafür, dass sich diese schöne Tradition fortsetzt.",
+    "alt": "Historische Ansicht"
+  }
+},
+"jobs": {
+  "intro": {
+    "text1": "Das Hotel Schöne Aussicht ist ein Drei-Sterne-Haus mit 48 Zimmern im östlichen Frankfurter Stadtteil Bergen-Enkheim. Wir bieten guten Komfort, persönlich-familiäre Atmosphäre und einen fantastischen Blick auf Frankfurt. Geschäftsreisende und Messegäste zählen ebenso wie Privatreisende zu unserem Gästekreis. Nach umfassenden Renovierungsarbeiten führen wir die „Schöne Aussicht“ mit einem neuen, dynamischen Team.",
+    "text2": "Zur Verstärkung unseres Teams suchen wir eine/n"
+  },
+  "currentPosition": "Aktuelle Stelle",
+  "speaksForYouTitle": "Das spricht für Sie",
+  "tasksTitle": "Ihre Aufgaben",
+  "speaksForUsTitle": "Das spricht für uns",
+  "hotelName": "Schöne Aussicht",
+  "address": "Im Sperber 24 | 60388 Frankfurt am Main, Deutschland",
+  "emailLabel": "E-Mail",
+  "internetLabel": "Internet",
+  "frontOffice": {
+    "title": "FRONT OFFICE MANAGER (M/W)",
+    "speaksForYou": [
+      "abgeschlossene Berufsausbildung oder Studium in der Hotellerie",
+      "Berufserfahrung in der Hotellerie sowie im Bereich Rezeption",
+      "Kommunikationsfähigkeit & Einfühlungsvermögen",
+      "sympathisches Auftreten, einwandfreie Umgangsformen",
+      "strukturierte und selbständige Arbeitsweise",
+      "sehr gute Deutsch- und Englischkenntnisse, weitere Fremdsprachenkenntnisse sind herzlich willkommen"
+    ],
+    "tasks": [
+      "Leitung des Front Office Teams",
+      "Koordination der täglichen An- und Abreisen",
+      "Erstellung von Dienstplänen und Urlaubsanträgen",
+      "Bearbeitung von Anfragen, Durchführung von Reservierungen und Buchungen (PROTEL)",
+      "Portalpflege mit Channel Manager Siteminder",
+      "Erfahrungen im Tagungsverkauf erwünscht",
+      "Betreuung von Großkunden"
+    ],
+    "finalText": "Bitte senden Sie Ihre aussagekräftigen Bewerbungsunterlagen per E-Mail an:"
+  },
+  "receptionist": {
+    "title": "(VZ/TZ) REZEPTIONIST (M/W/D)",
+    "speaksForYou": [
+      "abgeschlossene Berufsausbildung und idealerweise schon Berufserfahrung in Hotels ähnlicher Größe",
+      "Kommunikationsfähigkeit & Einfühlungsvermögen",
+      "sympathisches Auftreten, einwandfreie Umgangsformen",
+      "gute Sprachkenntnisse in Deutsch und Englisch, weitere Sprachkenntnisse sind herzlich willkommen"
+    ],
+    "tasks": [
+      "Begrüßung unserer Gäste, Check-In/Check-Out der Gäste",
+      "Reservierungsannahme für Zimmer und Veranstaltungen",
+      "Erstellung von Ablaufplänen für Veranstaltungen",
+      "Persönliche und telefonische Beratung und Betreuung unserer Gäste"
+    ],
+    "finalText": "Wir freuen uns auf Ihre aussagekräftigen Bewerbungsunterlagen per E-Mail an:"
+  },
+  "speaksForUs": [
+    "sympathisches Team",
+    "sehr gute, überdurchschnittliche Bezahlung",
+    "verlässliche Arbeitszeiten",
+    "spannendes Umfeld mit der Möglichkeit, eigene Ideen zu verwirklichen",
+    "angenehme Arbeitsatmosphäre"
+  ],
+  "initiative": {
+    "title": "Initiativbewerbungen",
+    "text1": "Sie möchten gern im Hotel Schöne Aussicht arbeiten, finden aber kein passendes Stellenangebot? Bewerben Sie sich gern initiativ, denn wir sind immer auf der Suche nach Menschen, die beruflich in Hotellerie oder Gastronomie zu Hause sind und nach einem neuen Job suchen ...",
+    "text2": "Wichtig für uns ist, dass Sie einschlägige Berufserfahrungen haben, gut im Team und gern für unsere Gäste arbeiten. Wir bieten Ihnen eine angenehme Arbeitsatmosphäre in einem sympathischen Team sowie attraktive Bezahlung und auf Wunsch flexible Arbeitszeiten.",
+    "emailLabel": "E-Mail",
+    "sendTo": "Bitte senden Sie Ihre Initiativbewerbung an"
+  }
+},
+"location": {
+  "exteriorAlt": "Hotel Schöne Aussicht Außenansicht",
+  "locationTitle": "Lage, Anfahrt, Parken",
+  "locationText": "Die Schöne Aussicht liegt mitten in der Metropolregion Rhein-Main – von hier aus sind Sie schnell in der Frankfurter Innenstadt, am Hauptbahnhof und am Frankfurter Flughafen.",
+  "openInGoogleMaps": "Auf Google Maps öffnen",
+  "parkingTitle": "Kostenfreie Parkplätze",
+  "parkingText1": "Wir haben einige Hotelparkplätze, aber Sie können auch rund um das Hotel auf der Straße parken. Neben dem Hotelparkplatz direkt neben dem Eingang gibt es unterhalb des Hauses weitere Stellplätze. Wenn Sie Ihr Gepäck in der Schönen Aussicht ausgeladen haben, können Sie auch dort kostenfrei parken.",
+  "parkingText2": "Sie müssen allerdings einmal um den Block fahren: Bitte fahren Sie am Hotel den Berg hinunter und nach 100 m rechts in den Heinrich-Bingemer-Weg, nach 110 m rechts in die Röhrtengasse und nach 50 m rechts in die Straße Am Wildhof. Hier finden Sie am Ende der Straße Hotelparkplätze. Von dort erreichen Sie über eine Wendeltreppe den Haupteingang.",
+  "parkingAlt": "Parkplatzbereich"
+},
+"footer": {
+  "impressum": "Impressum",
+  "datenschutz": "Datenschutz"
+},
+"impressum": {
+  "addressTitle": "Anschrift",
+  "hotelName": "Schöne Aussicht",
+  "companyName": "KL Hotels GmbH",
+  "street": "Im Sperber 24",
+  "city": "D-60388 Frankfurt am Main",
+  "representedBy": "Vertreten durch die Geschäftsführer:",
+  "managingDirectors": "Alex Khanna, Anket Khanna, Akshy Lund und Ekant Lund",
+  "tel": "Tel. +49 69 333 222 33",
+  "fax": "Fax: +49 69 333 222 55",
+  "email": "E-Mail: info@schoene-aussicht.de",
+  "website": "Internet: www.schoene-aussicht.de",
+  "vatId": "Umsatzsteuer-ID: DE325743412",
+  "commercialRegister": "Handelsregister: Frankfurt/M HRB 115991",
+  "technicalMaintenance": "Technische Wartung und Pflege",
+  "ffmMedia": "ffm.media e.K.",
+  "ffmAddress": "Paul-Ehrlich-Str.38\n63322 Rödermark bei Frankfurt",
+  "ffmTel": "Tel.: 069- 3487 311 80",
+  "ffmEmail": "E-Mail: service@ffm.media",
+  "ffmWebsite": "Internet: www.ffm.media",
+  "legalNotes": "Rechtliche Hinweise:",
+  "contentTitle": "1. Inhalt des Onlineangebotes",
+  "contentText": "Der Autor übernimmt keinerlei Gewähr für die Aktualität, Korrektheit, Vollständigkeit oder Qualität der bereitgestellten Informationen. Haftungsansprüche gegen den Autor, welche sich auf Schäden materieller oder ideeller Art beziehen, die durch die Nutzung oder Nichtnutzung der dargebotenen Informationen bzw. durch die Nutzung fehlerhafter und unvollständiger Informationen verursacht wurden sind grundsätzlich ausgeschlossen, sofern seitens des Autors kein nachweislich vorsätzliches oder grob fahrlässiges Verschulden vorliegt. Alle Angebote sind freibleibend und unverbindlich. Der Autor behält es sich ausdrücklich vor, Teile der Seiten oder das gesamte Angebot ohne gesonderte Ankündigung zu verändern, zu ergänzen, zu löschen oder die Veröffentlichung zeitweise oder endgültig einzustellen.",
+  "linksTitle": "2. Verweise und Links",
+  "linksText": "Bei direkten oder indirekten Verweisen auf fremde Internetseiten (\"Links\"), die außerhalb des Verantwortungsbereiches des Autors liegen, würde eine Haftungsverpflichtung ausschließlich in dem Fall in Kraft treten, in dem der Autor von den Inhalten Kenntnis hat und es ihm technisch möglich und zumutbar wäre, die Nutzung im Falle rechtswidriger Inhalte zu verhindern. Der Autor erklärt daher ausdrücklich, dass zum Zeitpunkt der Linksetzung die entsprechenden verlinkten Seiten frei von illegalen Inhalten waren. Der Autor hat keinerlei Einfluss auf die aktuelle und zukünftige Gestaltung und auf die Inhalte der gelinkten/verknüpften Seiten. Deshalb distanziert er sich hiermit ausdrücklich von allen Inhalten aller gelinkten /verknüpften Seiten, die nach der Linksetzung verändert wurden. Diese Feststellung gilt für alle innerhalb des eigenen Internetangebotes gesetzten Links und Verweise sowie für Fremdeinträge in vom Autor eingerichteten Gästebüchern, Diskussionsforen und Mailinglisten. Für illegale, fehlerhafte oder unvollständige Inhalte und insbesondere für Schäden, die aus der Nutzung oder Nichtnutzung solcherart dargebotener Informationen entstehen, haftet allein der Anbieter der Seite, auf welche verwiesen wurde, nicht derjenige, der über Links auf die jeweilige Veröffentlichung lediglich verweist.",
+  "copyrightTitle": "3. Urheber- und Kennzeichenrecht",
+  "copyrightText": "Der Autor ist bestrebt, in allen Publikationen die Urheberrechte der verwendeten Grafiken, Tondokumente, Videosequenzen und Texte zu beachten, von ihm selbst erstellte Grafiken, Tondokumente, Videosequenzen und Texte zu nutzen oder auf lizenzfreie Grafiken, Tondokumente, Videosequenzen und Texte zurückzugreifen. Alle innerhalb des Internetangebotes genannten und ggf. durch Dritte geschützten Marken- und Warenzeichen unterliegen uneingeschränkt den Bestimmungen des jeweils gültigen Kennzeichenrechts und den Besitzrechten der jeweiligen eingetragenen Eigentümer. Allein aufgrund der bloßen Nennung ist nicht der Schluss zu ziehen, dass Markenzeichen nicht durch Rechte Dritter geschützt sind! Das Copyright für veröffentlichte, vom Autor selbst erstellte Objekte bleibt allein beim Autor der Seiten. Eine Vervielfältigung oder Verwendung solcher Grafiken, Tondokumente, Videosequenzen und Texte in anderen elektronischen oder gedruckten Publikationen ist ohne ausdrückliche Zustimmung des Autors nicht gestattet.",
+  "validityTitle": "4. Rechtswirksamkeit dieses Haftungsausschlusses",
+  "validityText": "Dieser Haftungsausschluss ist als Teil des Internetangebotes zu betrachten, von dem aus auf diese Seite verwiesen wurde. Sofern Teile oder einzelne Formulierungen dieses Textes der geltenden Rechtslage nicht, nicht mehr oder nicht vollständig entsprechen sollten, bleiben die übrigen Teile des Dokumentes in ihrem Inhalt und ihrer Gültigkeit davon unberührt."
+},
+"privacy": {
+  "title": "Datenschutzerklärung",
+  "section1": {
+    "title": "1. Datenschutz auf einen Blick",
+    "general": {
+      "title": "Allgemeine Hinweise",
+      "text": "Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren personenbezogenen Daten passiert, wenn Sie diese Website besuchen. Personenbezogene Daten sind alle Daten, mit denen Sie persönlich identifiziert werden können. Ausführliche Informationen zum Thema Datenschutz entnehmen Sie unserer unter diesem Text aufgeführten Datenschutzerklärung."
+    },
+    "dataCollection": {
+      "title": "Datenerfassung auf dieser Website",
+      "text": "Die Datenverarbeitung auf dieser Website erfolgt durch den Websitebetreiber. Dessen Kontaktdaten können Sie dem Abschnitt „Hinweis zur Verantwortlichen Stelle“ in dieser Datenschutzerklärung entnehmen."
+    },
+    "howWeCollect": {
+      "title": "Wie erfassen wir Ihre Daten?",
+      "text": "Ihre Daten werden zum einen dadurch erhoben, dass Sie uns diese mitteilen. Hierbei kann es sich z. B. um Daten handeln, die Sie in ein Kontaktformular eingeben. Andere Daten werden automatisch oder nach Ihrer Einwilligung beim Besuch der Website durch unsere IT-Systeme erfasst. Das sind vor allem technische Daten (z. B. Internetbrowser, Betriebssystem oder Uhrzeit des Seitenaufrufs). Die Erfassung dieser Daten erfolgt automatisch, sobald Sie diese Website betreten."
+    },
+    "whatWeUse": {
+      "title": "Wofür nutzen wir Ihre Daten?",
+      "text": "Ein Teil der Daten wird erhoben, um eine fehlerfreie Bereitstellung der Website zu gewährleisten. Andere Daten können zur Analyse Ihres Nutzerverhaltens verwendet werden."
+    },
+    "yourRights": {
+      "title": "Welche Rechte haben Sie bezüglich Ihrer Daten?",
+      "text": "Sie haben jederzeit das Recht, unentgeltlich Auskunft über Herkunft, Empfänger und Zweck Ihrer gespeicherten personenbezogenen Daten zu erhalten. Sie haben außerdem ein Recht, die Berichtigung oder Löschung dieser Daten zu verlangen. Wenn Sie eine Einwilligung zur Datenverarbeitung erteilt haben, können Sie diese Einwilligung jederzeit für die Zukunft widerrufen. Außerdem haben Sie das Recht, unter bestimmten Umständen die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen. Des Weiteren steht Ihnen ein Beschwerderecht bei der zuständigen Aufsichtsbehörde zu. Hierzu sowie zu weiteren Fragen zum Thema Datenschutz können Sie sich jederzeit an uns wenden."
+    },
+    "thirdPartyTools": {
+      "title": "Analyse-Tools und Tools von Drittanbietern",
+      "text": "Beim Besuch dieser Website kann Ihr Surf-Verhalten statistisch ausgewertet werden. Das geschieht vor allem mit sogenannten Analyseprogrammen. Detaillierte Informationen zu diesen Analyseprogrammen finden Sie in der folgenden Datenschutzerklärung."
+    }
+  },
+  "section2": {
+    "title": "2. Hosting",
+    "externalHosting": {
+      "title": "Externes Hosting",
+      "text": "Diese Website wird extern gehostet. Die personenbezogenen Daten, die auf dieser Website erfasst werden, werden auf den Servern des Hosters / der Hoster gespeichert. Hierbei kann es sich v. a. um IP-Adressen, Kontaktanfragen, Meta- und Kommunikationsdaten, Vertragsdaten, Kontaktdaten, Namen, Websitezugriffe und sonstige Daten, die über eine Website generiert werden, handeln. Das externe Hosting erfolgt zum Zwecke der Vertragserfüllung gegenüber unseren potenziellen und bestehenden Kunden (Art. 6 Abs. 1 lit. b DSGVO) und im Interesse einer sicheren, schnellen und effizienten Bereitstellung unseres Online-Angebots durch einen professionellen Anbieter (Art. 6 Abs. 1 lit. f DSGVO). Sofern eine entsprechende Einwilligung abgefragt wurde, erfolgt die Verarbeitung ausschließlich auf Grundlage von Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TTDSG, soweit die Einwilligung die Speicherung von Cookies oder den Zugriff auf Informationen im Endgerät des Nutzers (z. B. Device-Fingerprinting) im Sinne des TTDSG umfasst. Die Einwilligung ist jederzeit widerrufbar. Unser(e) Hoster wird bzw. werden Ihre Daten nur insoweit verarbeiten, wie dies zur Erfüllung seiner Leistungspflichten erforderlich ist und unsere Weisungen in Bezug auf diese Daten befolgen.",
+      "note": "Wir haben einen Vertrag über Auftragsverarbeitung (AVV) geschlossen, um den Schutz Ihrer Daten nach DSGVO-Standard zu gewährleisten."
+    },
+    "dataProcessing": {
+      "text": "Wir haben einen Vertrag über Auftragsverarbeitung (AVV) zur Nutzung des oben genannten Dienstes geschlossen. Hierbei handelt es sich um einen datenschutzrechtlich vorgeschriebenen Vertrag, der gewährleistet, dass dieser die personenbezogenen Daten unserer Websitebesucher nur nach unseren Weisungen und unter Einhaltung der DSGVO verarbeitet."
+    }
+  },
+  "section3": {
+    "title": "3. Allgemeine Hinweise und Pflichtinformationen",
+    "dataProtection": {
+      "title": "Datenschutz",
+      "text1": "Die Betreiber dieser Seiten nehmen den Schutz Ihrer persönlichen Daten sehr ernst. Wir behandeln Ihre personenbezogenen Daten vertraulich und entsprechend den gesetzlichen Datenschutzvorschriften sowie dieser Datenschutzerklärung.",
+      "text2": "Wenn Sie diese Website benutzen, werden verschiedene personenbezogene Daten erhoben. Personenbezogene Daten sind Daten, mit denen Sie persönlich identifiziert werden können. Die vorliegende Datenschutzerklärung erläutert, welche Daten wir erheben und wofür wir sie nutzen. Sie erläutert auch, wie und zu welchem Zweck das geschieht.",
+      "text3": "Wir weisen darauf hin, dass die Datenübertragung im Internet (z. B. bei der Kommunikation per E-Mail) Sicherheitslücken aufweisen kann. Ein lückenloser Schutz der Daten vor dem Zugriff durch Dritte ist nicht möglich."
+    },
+    "responsibleParty": {
+      "title": "Hinweis zur verantwortlichen Stelle",
+      "note": "Verantwortliche Stelle ist die natürliche oder juristische Person, die allein oder gemeinsam mit anderen über die Zwecke und Mittel der Verarbeitung von personenbezogenen Daten (z. B. Namen, E-Mail-Adressen o. Ä.) entscheidet."
+    },
+    "retentionPeriod": {
+      "title": "Speicherdauer",
+      "text": "Soweit innerhalb dieser Datenschutzerklärung keine speziellere Speicherdauer genannt wurde, verbleiben Ihre personenbezogenen Daten bei uns, bis der Zweck für die Datenverarbeitung entfällt. Wenn Sie ein berechtigtes Löschersuchen geltend machen oder eine Einwilligung zur Datenverarbeitung widerrufen, werden Ihre Daten gelöscht, sofern wir keine anderen rechtlich zulässigen Gründe für die Speicherung Ihrer personenbezogenen Daten haben (z. B. steuer- oder handelsrechtliche Aufbewahrungsfristen); im letztgenannten Fall erfolgt die Löschung nach Fortfall dieser Gründe."
+    },
+    "legalBasis": {
+      "title": "Allgemeine Hinweise zu den Rechtsgrundlagen der Datenverarbeitung auf dieser Website",
+      "text": "Sofern Sie in die Datenverarbeitung eingewilligt haben, verarbeiten wir Ihre personenbezogenen Daten auf Grundlage von Art. 6 Abs. 1 lit. a DSGVO bzw. Art. 9 Abs. 2 lit. a DSGVO, sofern besondere Datenkategorien nach Art. 9 Abs. 1 DSGVO verarbeitet werden. Im Falle einer ausdrücklichen Einwilligung in die Übertragung personenbezogener Daten in Drittstaaten erfolgt die Datenverarbeitung außerdem auf Grundlage von Art. 49 Abs. 1 lit. a DSGVO. Sofern Sie in die Speicherung von Cookies oder in den Zugriff auf Informationen in Ihr Endgerät (z. B. via Device-Fingerprinting) eingewilligt haben, erfolgt die Datenverarbeitung zusätzlich auf Grundlage von § 25 Abs. 1 TTDSG. Die Einwilligung ist jederzeit widerrufbar. Sind Ihre Daten zur Vertragserfüllung oder zur Durchführung vorvertraglicher Maßnahmen erforderlich, verarbeiten wir Ihre Daten auf Grundlage des Art. 6 Abs. 1 lit. b DSGVO. Des Weiteren verarbeiten wir Ihre Daten, sofern diese zur Erfüllung einer rechtlichen Verpflichtung erforderlich sind auf Grundlage von Art. 6 Abs. 1 lit. c DSGVO. Die Datenverarbeitung kann ferner auf Grundlage unseres berechtigten Interesses nach Art. 6 Abs. 1 lit. f DSGVO erfolgen. Über die jeweils im Einzelfall einschlägigen Rechtsgrundlagen wird in den folgenden Absätzen dieser Datenschutzerklärung informiert."
+    },
+    "dataTransferUSA": {
+      "title": "Hinweis zur Datenweitergabe in die USA und sonstige Drittstaaten",
+      "text": "Wir verwenden unter anderem Tools von Unternehmen mit Sitz in den USA oder sonstigen datenschutzrechtlich nicht sicheren Drittstaaten. Wenn diese Tools aktiv sind, können Ihre personenbezogene Daten in diese Drittstaaten übertragen und dort verarbeitet werden. Wir weisen darauf hin, dass in diesen Ländern kein mit der EU vergleichbares Datenschutzniveau garantiert werden kann. Beispielsweise sind US-Unternehmen dazu verpflichtet, personenbezogene Daten an Sicherheitsbehörden herauszugeben, ohne dass Sie als Betroffener hiergegen gerichtlich vorgehen könnten. Es kann daher nicht ausgeschlossen werden, dass US-Behörden (z. B. Geheimdienste) Ihre auf US-Servern befindlichen Daten zu Überwachungszwecken verarbeiten, auswerten und dauerhaft speichern. Wir haben auf diese Verarbeitungstätigkeiten keinen Einfluss."
+    },
+    "withdrawalOfConsent": {
+      "title": "Widerruf Ihrer Einwilligung zur Datenverarbeitung",
+      "text": "Viele Datenverarbeitungsvorgänge sind nur mit Ihrer ausdrücklichen Einwilligung möglich. Sie können eine bereits erteilte Einwilligung jederzeit widerrufen. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Datenverarbeitung bleibt vom Widerruf unberührt."
+    },
+    "objectionRight": {
+      "title": "Widerspruchsrecht gegen die Datenerhebung in besonderen Fällen sowie gegen Direktwerbung (Art. 21 DSGVO)",
+      "text": "WENN DIE DATENVERARBEITUNG AUF GRUNDLAGE VON ART. 6 ABS. 1 LIT. E ODER F DSGVO ERFOLGT, HABEN SIE JEDERZEIT DAS RECHT, AUS GRÜNDEN, DIE SICH AUS IHRER BESONDEREN SITUATION ERGEBEN, GEGEN DIE VERARBEITUNG IHRER PERSONENBEZOGENEN DATEN WIDERSPRUCH EINZULEGEN; DIES GILT AUCH FÜR EIN AUF DIESE BESTIMMUNGEN GESTÜTZTES PROFILING. DIE JEWEILIGE RECHTSGRUNDLAGE, AUF DENEN EINE VERARBEITUNG BERUHT, ENTNEHMEN SIE DIESER DATENSCHUTZERKLÄRUNG. WENN SIE WIDERSPRUCH EINLEGEN, WERDEN WIR IHRE BETROFFENEN PERSONENBEZOGENEN DATEN NICHT MEHR VERARBEITEN, ES SEI DENN, WIR KÖNNEN ZWINGENDE SCHUTZWÜRDIGE GRÜNDE FÜR DIE VERARBEITUNG NACHWEISEN, DIE IHRE INTERESSEN, RECHTE UND FREIHEITEN ÜBERWIEGEN ODER DIE VERARBEITUNG DIENT DER GELTENDMACHUNG, AUSÜBUNG ODER VERTEIDIGUNG VON RECHTSANSPRÜCHEN (WIDERSPRUCH NACH ART. 21 ABS. 1 DSGVO). WERDEN IHRE PERSONENBEZOGENEN DATEN VERARBEITET, UM DIREKTWERBUNG ZU BETREIBEN, SO HABEN SIE DAS RECHT, JEDERZEIT WIDERSPRUCH GEGEN DIE VERARBEITUNG SIE BETREFFENDER PERSONENBEZOGENER DATEN ZUM ZWECKE DERARTIGER WERBUNG EINZULEGEN; DIES GILT AUCH FÜR DAS PROFILING, SOWEIT ES MIT SOLCHER DIREKTWERBUNG IN VERBINDUNG STEHT. WENN SIE WIDERSPRECHEN, WERDEN IHRE PERSONENBEZOGENEN DATEN ANSCHLIESSEND NICHT MEHR ZUM ZWECKE DER DIREKTWERBUNG VERWENDET (WIDERSPRUCH NACH ART. 21 ABS. 2 DSGVO).",
+      "note": "Der vollständige Text ist gemäß den gesetzlichen Anforderungen in der Web-Version einsehbar."
+    },
+    "complaintRight": {
+      "title": "Beschwerderecht bei der zuständigen Aufsichtsbehörde",
+      "text": "Im Falle von Verstößen gegen die DSGVO steht den Betroffenen ein Beschwerderecht bei einer Aufsichtsbehörde, insbesondere in dem Mitgliedstaat ihres gewöhnlichen Aufenthalts, ihres Arbeitsplatzes oder des Orts des mutmaßlichen Verstoßes zu. Das Beschwerderecht besteht unbeschadet anderweitiger verwaltungsrechtlicher oder gerichtlicher Rechtsbehelfe."
+    },
+    "dataPortability": {
+      "title": "Recht auf Datenübertragbarkeit",
+      "text": "Sie haben das Recht, Daten, die wir auf Grundlage Ihrer Einwilligung oder in Erfüllung eines Vertrags automatisiert verarbeiten, an sich oder an einen Dritten in einem gängigen, maschinenlesbaren Format aushändigen zu lassen. Sofern Sie die direkte Übertragung der Daten an einen anderen Verantwortlichen verlangen, erfolgt dies nur, soweit es technisch machbar ist."
+    },
+    "accessRectificationErasure": {
+      "title": "Auskunft, Berichtigung und Löschung",
+      "text": "Sie haben im Rahmen der geltenden gesetzlichen Bestimmungen jederzeit das Recht auf unentgeltliche Auskunft über Ihre gespeicherten personenbezogenen Daten, deren Herkunft und Empfänger und den Zweck der Datenverarbeitung und ggf. ein Recht auf Berichtigung oder Löschung dieser Daten. Hierzu sowie zu weiteren Fragen zum Thema personenbezogene Daten können Sie sich jederzeit an uns wenden."
+    },
+    "restrictionOfProcessing": {
+      "title": "Recht auf Einschränkung der Verarbeitung",
+      "text": "Sie haben das Recht, die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen. Hierzu können Sie sich jederzeit an uns wenden. Das Recht auf Einschränkung der Verarbeitung besteht in folgenden Fällen:",
+      "cases": [
+        "Wenn Sie die Richtigkeit Ihrer bei uns gespeicherten personenbezogenen Daten bestreiten, benötigen wir in der Regel Zeit, um dies zu überprüfen. Für die Dauer der Prüfung haben Sie das Recht, die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen.",
+        "Wenn die Verarbeitung Ihrer personenbezogenen Daten unrechtmäßig geschah/geschieht, können Sie statt der Löschung die Einschränkung der Datenverarbeitung verlangen.",
+        "Wenn wir Ihre personenbezogenen Daten nicht mehr benötigen, Sie sie jedoch zur Ausübung, Verteidigung oder Geltendmachung von Rechtsansprüchen benötigen, haben Sie das Recht, statt der Löschung die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen.",
+        "Wenn Sie einen Widerspruch nach Art. 21 Abs. 1 DSGVO eingelegt haben, muss eine Abwägung zwischen Ihren und unseren Interessen vorgenommen werden. Solange noch nicht feststeht, wessen Interessen überwiegen, haben Sie das Recht, die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen.",
+        "Wenn Sie die Verarbeitung Ihrer personenbezogenen Daten eingeschränkt haben, dürfen diese Daten – von ihrer Speicherung abgesehen – nur mit Ihrer Einwilligung oder zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen oder zum Schutz der Rechte einer anderen natürlichen oder juristischen Person oder aus Gründen eines wichtigen öffentlichen Interesses der Europäischen Union oder eines Mitgliedstaats verarbeitet werden."
+      ]
+    },
+    "sslTls": {
+      "title": "SSL- bzw. TLS-Verschlüsselung",
+      "text": "Diese Seite nutzt aus Sicherheitsgründen und zum Schutz der Übertragung vertraulicher Inhalte, wie zum Beispiel Bestellungen oder Anfragen, die Sie an uns als Seitenbetreiber senden, eine SSL- bzw. TLS-Verschlüsselung. Eine verschlüsselte Verbindung erkennen Sie daran, dass die Adresszeile des Browsers von „http://“ auf „https://“ wechselt und an dem Schloss-Symbol in Ihrer Browserzeile. Wenn die SSL- bzw. TLS-Verschlüsselung aktiviert ist, können die Daten, die Sie an uns übermitteln, nicht von Dritten mitgelesen werden."
+    },
+    "objectionToAdvertisingEmails": {
+      "title": "Widerspruch gegen Werbe-E-Mails",
+      "text": "Der Nutzung von im Rahmen der Impressumspflicht veröffentlichten Kontaktdaten zur Übersendung von nicht ausdrücklich angeforderter Werbung und Informationsmaterialien wird hiermit widersprochen. Die Betreiber der Seiten behalten sich ausdrücklich rechtliche Schritte im Falle der unverlangten Zusendung von Werbeinformationen, etwa durch Spam-E-Mails, vor."
+    }
+  },
+  "section4": {
+    "title": "4. Datenerfassung auf dieser Website",
+    "cookies": {
+      "title": "Cookies",
+      "text1": "Unsere Internetseiten verwenden so genannte „Cookies“. Cookies sind kleine Datenpakete und richten auf Ihrem Endgerät keinen Schaden an. Sie werden entweder vorübergehend für die Dauer einer Sitzung (Session-Cookies) oder dauerhaft (permanente Cookies) auf Ihrem Endgerät gespeichert. Session-Cookies werden nach Ende Ihres Besuchs automatisch gelöscht. Permanente Cookies bleiben auf Ihrem Endgerät gespeichert, bis Sie diese selbst löschen oder eine automatische Löschung durch Ihren Webbrowser erfolgt.",
+      "text2": "Cookies können von uns (First-Party-Cookies) oder von Drittunternehmen stammen (sog. Third-Party-Cookies). Third-Party-Cookies ermöglichen die Einbindung bestimmter Dienstleistungen von Drittunternehmen innerhalb von Webseiten (z. B. Cookies zur Abwicklung von Zahlungsdienstleistungen).",
+      "text3": "Cookies haben verschiedene Funktionen. Zahlreiche Cookies sind technisch notwendig, da bestimmte Webseitenfunktionen ohne diese nicht funktionieren würden (z. B. die Warenkorbfunktion oder die Anzeige von Videos). Andere Cookies können zur Auswertung des Nutzerverhaltens oder zu Werbezwecken verwendet werden.",
+      "text4": "Cookies, die zur Durchführung des elektronischen Kommunikationsvorgangs, zur Bereitstellung bestimmter, von Ihnen erwünschter Funktionen (z. B. für die Warenkorbfunktion) oder zur Optimierung der Website (z. B. Cookies zur Messung des Webpublikums) erforderlich sind (notwendige Cookies), werden auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO gespeichert, sofern keine andere Rechtsgrundlage angegeben wird. Der Websitebetreiber hat ein berechtigtes Interesse an der Speicherung von notwendigen Cookies zur technisch fehlerfreien und optimierten Bereitstellung seiner Dienste. Sofern eine Einwilligung zur Speicherung von Cookies und vergleichbaren Wiedererkennungstechnologien abgefragt wurde, erfolgt die Verarbeitung ausschließlich auf Grundlage dieser Einwilligung (Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TTDSG); die Einwilligung ist jederzeit widerrufbar.",
+      "text5": "Sie können Ihren Browser so einstellen, dass Sie über das Setzen von Cookies informiert werden und Cookies nur im Einzelfall erlauben, die Annahme von Cookies für bestimmte Fälle oder generell ausschließen sowie das automatische Löschen der Cookies beim Schließen des Browsers aktivieren. Bei der Deaktivierung von Cookies kann die Funktionalität dieser Website eingeschränkt sein. Welche Cookies und Dienste auf dieser Website eingesetzt werden, können Sie dieser Datenschutzerklärung entnehmen."
+    },
+    "usercentrics": {
+      "title": "Einwilligung mit Usercentrics",
+      "text1": "Diese Website nutzt die Consent-Technologie von Usercentrics, um Ihre Einwilligung zur Speicherung bestimmter Cookies auf Ihrem Endgerät oder zum Einsatz bestimmter Technologien einzuholen und diese datenschutzkonform zu dokumentieren. Anbieter dieser Technologie ist die Usercentrics GmbH, Sendlinger Straße 7, 80331 München, Website: https://usercentrics.com/de/ (im Folgenden „Usercentrics“).",
+      "text2": "Wenn Sie unsere Website betreten, werden folgende personenbezogene Daten an Usercentrics übertragen:",
+      "transferredData": [
+        "Ihre Einwilligung(en) bzw. der Widerruf Ihrer Einwilligung(en)",
+        "Ihre IP-Adresse",
+        "Informationen über Ihren Browser",
+        "Informationen über Ihr Endgerät",
+        "Zeitpunkt Ihres Besuchs auf der Website"
+      ],
+      "text3": "Des Weiteren speichert Usercentrics ein Cookie in Ihrem Browser, um Ihnen die erteilten Einwilligungen bzw. deren Widerruf zuordnen zu können. Die so erfassten Daten werden gespeichert, bis Sie uns zur Löschung auffordern, das Usercentrics-Cookie selbst löschen oder der Zweck für die Datenspeicherung entfällt. Zwingende gesetzliche Aufbewahrungspflichten bleiben unberührt.",
+      "text4": "Das Usercentrics-Banner auf dieser Website wurde mit Hilfe von eRecht24 konfiguriert. Das erkennen Sie daran, dass im Banner das Logo von eRecht24 auftaucht. Um das eRecht24-Logo im Banner auszuspielen, wird eine Verbindung zum Bildserver von eRecht24 hergestellt. Hierbei wird auch die IP-Adresse übertragen, die jedoch nur in anonymisierter Form in den Server-Logs gespeichert wird. Der Bildserver von eRecht24 befindet sich in Deutschland bei einem deutschen Anbieter. Das Banner selbst wird ausschließlich von Usercentrics zur Verfügung gestellt.",
+      "text5": "Der Einsatz von Usercentrics erfolgt, um die gesetzlich vorgeschriebenen Einwilligungen für den Einsatz bestimmter Technologien einzuholen. Rechtsgrundlage hierfür ist Art. 6 Abs. 1 lit. c DSGVO. Wir haben einen Vertrag über Auftragsverarbeitung (AVV) zur Nutzung des oben genannten Dienstes geschlossen."
+    },
+    "contactForm": {
+      "title": "Anfrage per E-Mail, Telefon oder Telefax",
+      "text1": "Wenn Sie uns per E-Mail, Telefon oder Telefax kontaktieren, wird Ihre Anfrage inklusive aller daraus hervorgehenden personenbezogenen Daten (Name, Anfrage) zum Zwecke der Bearbeitung Ihres Anliegens bei uns gespeichert und verarbeitet. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter.",
+      "text2": "Die Verarbeitung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO, sofern Ihre Anfrage mit der Erfüllung eines Vertrags zusammenhängt oder zur Durchführung vorvertraglicher Maßnahmen erforderlich ist. In allen übrigen Fällen beruht die Verarbeitung auf unserem berechtigten Interesse an der effektiven Bearbeitung der an uns gerichteten Anfragen (Art. 6 Abs. 1 lit. f DSGVO) oder auf Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) sofern diese abgefragt wurde; die Einwilligung ist jederzeit widerrufbar.",
+      "text3": "Die von Ihnen an uns per Kontaktanfragen übersandten Daten verbleiben bei uns, bis Sie uns zur Löschung auffordern, Ihre Einwilligung zur Speicherung widerrufen oder der Zweck für die Datenspeicherung entfällt (z. B. nach abgeschlossener Bearbeitung Ihres Anliegens). Zwingende gesetzliche Bestimmungen – insbesondere gesetzliche Aufbewahrungsfristen – bleiben unberührt."
+    }
+  },
+  "section5": {
+    "title": "5. Analyse-Tools und Werbung",
+    "googleAnalytics": {
+      "text1": "Diese Website nutzt Funktionen des Webanalysedienstes Google Analytics. Anbieter ist die Google Ireland Limited („Google“), Gordon House, Barrow Street, Dublin 4, Irland.",
+      "text2": "Google Analytics ermöglicht es dem Websitebetreiber, das Verhalten der Websitebesucher zu analysieren. Hierbei erhält der Websitebetreiber verschiedene Nutzungsdaten, wie z. B. Seitenaufrufe, Verweildauer, verwendete Betriebssysteme und Herkunft des Nutzers. Diese Daten werden in einer User-ID zusammengefasst und dem jeweiligen Endgerät des Websitebesuchers zugeordnet.",
+      "text3": "Des Weiteren können wir mit Google Analytics u. a. Ihre Maus- und Scrollbewegungen und Klicks aufzeichnen. Ferner verwendet Google Analytics verschiedene Modellierungsansätze, um die erfassten Datensätze zu ergänzen und setzt Machine-Learning-Technologien bei der Datenanalyse ein.",
+      "text4": "Google Analytics verwendet Technologien, die die Wiedererkennung des Nutzers zum Zwecke der Analyse des Nutzerverhaltens ermöglichen (z. B. Cookies oder Device-Fingerprinting). Die von Google erfassten Informationen über die Benutzung dieser Website werden in der Regel an einen Server von Google in den USA übertragen und dort gespeichert.",
+      "text5": "Die Nutzung dieses Dienstes erfolgt auf Grundlage Ihrer Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TTDSG. Die Einwilligung ist jederzeit widerrufbar.",
+      "text6": "Die Datenübertragung in die USA wird auf die Standardvertragsklauseln der EU-Kommission gestützt. Details finden Sie hier: https://privacy.google.com/businesses/controllerterms/mccs/",
+      "text7": "Sie können die Erfassung und Verarbeitung Ihrer Daten durch Google verhindern, indem Sie das unter dem folgenden Link verfügbare Browser-Plugin herunterladen und installieren: https://tools.google.com/dlpage/gaoptout?hl=de",
+      "text8": "Mehr Informationen zum Umgang mit Nutzerdaten bei Google Analytics finden Sie in der Datenschutzerklärung von Google: https://support.google.com/analytics/answer/6004245?hl=de. Wir haben mit Google einen Vertrag zur Auftragsverarbeitung abgeschlossen und setzen die strengen Vorgaben der deutschen Datenschutzbehörden bei der Nutzung von Google Analytics vollständig um."
+    }
+  },
+  "section6": {
+    "title": "6. Plugins und Tools",
+    "googleFonts": {
+      "title": "Google Fonts (lokales Hosting)",
+      "text": "Diese Seite nutzt zur einheitlichen Darstellung von Schriftarten so genannte Google Fonts, die von Google bereitgestellt werden. Die Google Fonts sind lokal installiert. Eine Verbindung zu Servern von Google findet dabei nicht statt. Weitere Informationen zu Google Fonts finden Sie unter https://developers.google.com/fonts/faq und in der Datenschutzerklärung von Google: https://policies.google.com/privacy?hl=de."
+    },
+    "googleMaps": {
+      "title": "Google Maps",
+      "text": "Diese Seite nutzt den Kartendienst Google Maps. Anbieter ist die Google Ireland Limited („Google“), Gordon House, Barrow Street, Dublin 4, Irland. Zur Nutzung der Funktionen von Google Maps ist es notwendig, Ihre IP-Adresse zu speichern. Diese Informationen werden in der Regel an einen Server von Google in den USA übertragen und dort gespeichert. Der Anbieter dieser Seite hat keinen Einfluss auf diese Datenübertragung. Wenn Google Maps aktiviert ist, kann Google zum Zwecke der einheitlichen Darstellung der Schriftarten Google Fonts verwenden. Beim Aufruf von Google Maps lädt Ihr Browser die benötigten Web Fonts in ihren Browsercache, um Texte und Schriftarten korrekt anzuzeigen. Die Nutzung von Google Maps erfolgt im Interesse einer ansprechenden Darstellung unserer Online-Angebote und an einer leichten Auffindbarkeit der von uns auf der Website angegebenen Orte. Dies stellt ein berechtigtes Interesse im Sinne von Art. 6 Abs. 1 lit. f DSGVO dar. Sofern eine entsprechende Einwilligung abgefragt wurde, erfolgt die Verarbeitung ausschließlich auf Grundlage von Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TTDSG, soweit die Einwilligung die Speicherung von Cookies oder den Zugriff auf Informationen im Endgerät des Nutzers (z. B. Device-Fingerprinting) im Sinne des TTDSG umfasst. Die Einwilligung ist jederzeit widerrufbar. Die Datenübertragung in die USA wird auf die Standardvertragsklauseln der EU-Kommission gestützt. Details finden Sie hier: https://privacy.google.com/businesses/gdprcontrollerterms/ und https://privacy.google.com/businesses/gdprcontrollerterms/sccs/. Mehr Informationen zum Umgang mit Nutzerdaten finden Sie in der Datenschutzerklärung von Google: https://policies.google.com/privacy?hl=de."
+    }
+  }
+}
+}

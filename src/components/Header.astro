@@ -1,0 +1,162 @@
+---
+import LanguageSwitcher from './LanguageSwitcher.astro';
+import { getLangFromCookies } from '../utils/lang.ts';
+import de from '../i18n/de.json';
+import en from '../i18n/en.json';
+import menuIcon from "../assets/images/menu.svg";
+
+const lang = getLangFromCookies(Astro);
+const t = lang === 'de' ? de : en;
+
+const navItems = [
+  { href: "/rooms", label: t.nav.rooms },
+  { href: "/meetings", label: t.nav.meetings },
+  { href: "/leisure-activities", label: t.nav.leisure },
+  { href: "/location", label: t.nav.location },
+  { href: "/gallery", label: t.nav.gallery },
+  { href: "/jobs", label: t.nav.jobs }
+];
+---
+
+<header id="main-header" class="absolute top-0 left-0 w-full z-50 h-[80px] lg:h-[95px] xl:h-[108px] flex items-center transition-all duration-300">
+  <div class="max-w-[95%] md:max-w-[90%] xl:max-w-[85%] mx-auto px-4 w-full flex justify-between items-center">
+    
+    <a href="/" class="flex-shrink-0 block transition-transform active:scale-95">
+      <img src='/favicon.svg' class="h-[50px] lg:h-[65px] xl:h-[78px] w-auto object-contain transition-all" alt="Logo" />
+    </a>
+
+    <nav class="hidden lg:flex gap-[15px] xl:gap-[35px] mx-4">
+      {navItems.map((item) => (
+        <a href={item.href} class="text-white hover:text-[#E4A464] transition-colors font-medium text-xs xl:text-base whitespace-nowrap">
+          {item.label}
+        </a>
+      ))}
+    </nav>
+
+    <div class="flex items-center gap-2 xl:gap-[20px] flex-shrink-0">
+      <LanguageSwitcher />
+      
+      <a href="https://reservations.hotel-spider.com/02B5d36f7701e76f?hidden_field_1=hidden_value_1&hidden_field_2=hidden_value_2&hidden_field_3=hidden_value_3&hidden_field_4=hidden_value_4&checkIn=2026-04-24&checkOut=2026-04-25" class="hidden md:flex items-center justify-center bg-[#E4A464] text-white px-3 xl:px-[20px] h-[36px] lg:h-[42px] xl:h-[48px] transition-all font-medium shadow-md hover:bg-[#d39353] whitespace-nowrap text-[10px] xl:text-sm" style="border-radius: 1px;">
+        {t.buttons.bookNow}
+      </a>
+
+      <button class="lg:hidden p-2 active:scale-90 transition-transform mobile-menu-toggle">
+        <img src={menuIcon.src} class="w-7 h-7 xl:w-8 xl:h-8 menu-white" alt="Menu" />
+      </button>
+    </div>
+  </div>
+</header>
+
+<header id="sticky-header" class="fixed top-0 left-0 w-full z-[100] h-[70px] lg:h-[80px] xl:h-[90px] flex items-center bg-white shadow-md transform -translate-y-full transition-all duration-300 ease-in-out pointer-events-none opacity-0">
+  <div class="max-w-[95%] md:max-w-[90%] xl:max-w-[85%] mx-auto px-4 w-full flex justify-between items-center">
+    
+    <a href="/" class="flex-shrink-0 block transition-transform active:scale-95">
+      <img src='/favicon.svg' class="h-[40px] lg:h-[50px] xl:h-[60px] w-auto brightness-0 object-contain transition-all" alt="Logo" /> 
+    </a>
+
+    <nav class="hidden lg:flex gap-[15px] xl:gap-[35px] mx-4">
+      {navItems.map((item) => (
+        <a href={item.href} class="text-[#323232] hover:text-[#E4A464] transition-colors font-medium text-xs xl:text-base whitespace-nowrap">
+          {item.label}
+        </a>
+      ))}
+    </nav>
+
+    <div class="flex items-center gap-2 xl:gap-[25px] flex-shrink-0">
+      <LanguageSwitcher />
+      <a href="https://reservations.hotel-spider.com/02B5d36f7701e76f?hidden_field_1=hidden_value_1&hidden_field_2=hidden_value_2&hidden_field_3=hidden_value_3&hidden_field_4=hidden_value_4&checkIn=2026-04-24&checkOut=2026-04-25" class="hidden md:flex items-center justify-center bg-[#E4A464] text-white px-3 xl:px-[20px] h-[36px] lg:h-[42px] xl:h-[48px] transition-all font-medium shadow-md hover:bg-[#d39353] whitespace-nowrap text-[10px] xl:text-sm" style="border-radius: 1px;">
+        {t.buttons.bookNow}
+      </a>
+      <button class="lg:hidden p-2 active:scale-90 transition-transform mobile-menu-toggle">
+        <img src={menuIcon.src} class="w-7 h-7 xl:w-8 xl:h-8 menu-dark" alt="Menu" />
+      </button>
+    </div>
+  </div>
+</header>
+
+<div 
+  id="mobile-menu" 
+  class="fixed inset-0 z-[200] opacity-0 pointer-events-none transition-all duration-400 ease-out lg:hidden"
+>
+  <div class="absolute inset-0 bg-black/40 backdrop-blur-md" id="close-overlay"></div>
+  
+  <div class="absolute inset-0 flex flex-col items-center justify-center p-8 text-center">
+    <button id="close-x" class="absolute top-6 right-6 text-white text-5xl font-light p-4 active:scale-90 transition-transform">
+      &times;
+    </button>
+
+    <nav class="flex flex-col gap-8">
+      {navItems.map((item, index) => (
+        <a 
+          href={item.href} 
+          class="nav-mobile-item text-white text-3xl font-light tracking-widest uppercase opacity-0 translate-y-4 transition-all duration-500"
+          style={`transition-delay: ${index * 50}ms`}
+        >
+          {item.label}
+        </a>
+      ))}
+      
+      <a href="https://reservations.hotel-spider.com/02B5d36f7701e76f?hidden_field_1=hidden_value_1&hidden_field_2=hidden_value_2&hidden_field_3=hidden_value_3&hidden_field_4=hidden_value_4&checkIn=2026-04-24&checkOut=2026-04-25" class="mt-4 bg-[#E4A464] text-white px-8 py-4 text-lg font-medium tracking-wide">
+        {t.buttons.bookNow}
+      </a>
+    </nav>
+  </div>
+</div>
+
+<script>
+  function initHeader() {
+    const stickyHeader = document.getElementById('sticky-header');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const navItems = document.querySelectorAll('.nav-mobile-item');
+    const toggles = document.querySelectorAll('.mobile-menu-toggle');
+    const closeBtns = [document.getElementById('close-overlay'), document.getElementById('close-x')];
+
+    function openMenu() {
+      mobileMenu?.classList.remove('opacity-0', 'pointer-events-none');
+      document.body.style.overflow = 'hidden';
+      
+      navItems.forEach(item => {
+        item.classList.remove('opacity-0', 'translate-y-4');
+        item.classList.add('opacity-100', 'translate-y-0');
+      });
+    }
+
+    function closeMenu() {
+      mobileMenu?.classList.add('opacity-0', 'pointer-events-none');
+      document.body.style.overflow = '';
+      
+      navItems.forEach(item => {
+        item.classList.add('opacity-0', 'translate-y-4');
+        item.classList.remove('opacity-100', 'translate-y-0');
+      });
+    }
+
+    toggles.forEach(t => t.addEventListener('click', openMenu));
+    closeBtns.forEach(b => b?.addEventListener('click', closeMenu));
+
+    let lastScrollTop = 0;
+    window.addEventListener('scroll', () => {
+      const st = window.pageYOffset || document.documentElement.scrollTop;
+      if (st > 500) {
+        if (st < lastScrollTop) {
+          stickyHeader?.classList.remove('-translate-y-full', 'opacity-0', 'pointer-events-none');
+        } else {
+          stickyHeader?.classList.add('-translate-y-full');
+        }
+      } else {
+        stickyHeader?.classList.add('-translate-y-full', 'opacity-0', 'pointer-events-none');
+      }
+      lastScrollTop = st;
+    }, { passive: true });
+  }
+
+  initHeader();
+  document.addEventListener('astro:after-swap', initHeader);
+</script>
+
+<style>
+  .brightness-0 { filter: brightness(0); }
+  .menu-white { filter: brightness(0) invert(1); }
+  .menu-dark { filter: brightness(0) opacity(0.8); }
+  #sticky-header { will-change: transform, opacity; }
+</style>

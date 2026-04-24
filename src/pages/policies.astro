@@ -1,0 +1,291 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import Container from '../components/Container.astro';
+import { getLangFromCookies } from '../utils/lang';
+
+import impressumBg from "../assets/images/impressum-bg.jpg";
+
+import de from '../i18n/de.json';
+import en from '../i18n/en.json';
+
+const lang = getLangFromCookies(Astro);
+const t = lang === 'de' ? de : en;
+---
+
+<Layout title={lang === 'de' ? "Datenschutzerklärung | Schöne Aussicht" : "Privacy Policy | Schöne Aussicht"}>
+  <Hero title={lang === 'de' ? "Datenschutz" : "Privacy"} backgroundSrc={impressumBg.src} />
+
+  <main class="py-8 sm:py-12 md:py-16 lg:py-20 xl:py-24 font-body text-[#323232]">
+    <Container>
+      <div class="max-w-[900px] mx-auto px-4 sm:px-6">
+        
+        <h1 class="font-title text-3xl sm:text-4xl md:text-5xl uppercase font-bold mb-8 sm:mb-12 tracking-wide reveal-up break-words">
+          {t.privacy.title}
+        </h1>
+
+        <div class="space-y-12 sm:space-y-16">
+          
+          <section class="reveal-up">
+            <h2 class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 border-b border-gray-200 pb-2 break-words">{t.privacy.section1.title}</h2>
+            
+            <div class="space-y-4 sm:space-y-6 opacity-90 leading-relaxed">
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section1.general.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section1.general.text}</p>
+              </div>
+
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section1.dataCollection.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section1.dataCollection.text}</p>
+              </div>
+
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section1.howWeCollect.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section1.howWeCollect.text}</p>
+              </div>
+
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section1.whatWeUse.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section1.whatWeUse.text}</p>
+              </div>
+
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section1.yourRights.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section1.yourRights.text}</p>
+              </div>
+
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section1.thirdPartyTools.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section1.thirdPartyTools.text}</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="reveal-up">
+            <h2 class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 border-b border-gray-200 pb-2 break-words">{t.privacy.section2.title}</h2>
+            <div class="space-y-3 sm:space-y-4 opacity-90 leading-relaxed">
+              <p class="font-bold text-sm sm:text-base break-words">{t.privacy.section2.externalHosting.title}</p>
+              <p class="text-sm sm:text-base break-words">{t.privacy.section2.externalHosting.text}</p>
+              <address class="not-italic bg-gray-50 p-3 sm:p-4 rounded-sm border-l-4 border-[#E4A464] break-words">
+                <p class="font-bold break-words">BINTESGMBH</p>
+                <p class="break-words">Hanauer Landstrasse 258-260</p>
+                <p class="break-words">60314 Frankfurt am Main</p>
+              </address>
+              <p class="text-xs sm:text-sm break-words">{t.privacy.section2.externalHosting.note}</p>
+              <p class="text-sm sm:text-base break-words">{t.privacy.section2.dataProcessing.text}</p>
+            </div>
+          </section>
+
+          <section class="reveal-up">
+            <h2 class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 border-b border-gray-200 pb-2 break-words">{t.privacy.section3.title}</h2>
+            <div class="space-y-6 sm:space-y-8 opacity-90 leading-relaxed">
+              
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section3.dataProtection.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section3.dataProtection.text1}</p>
+                <p class="mt-2 text-sm sm:text-base break-words">{t.privacy.section3.dataProtection.text2}</p>
+                <p class="mt-2 text-sm sm:text-base break-words">{t.privacy.section3.dataProtection.text3}</p>
+              </div>
+
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section3.responsibleParty.title}</h3>
+                <address class="not-italic space-y-1 break-words">
+                  <p class="font-bold uppercase break-words">Schöne Aussicht</p>
+                  <p class="break-words">KL Hotels GmbH</p>
+                  <p class="break-words">Im Sperber 24</p>
+                  <p class="break-words">D-60388 Frankfurt am Main</p>
+                  <p class="break-words">Telefon: +49 69 333 222 33</p>
+                  <p class="break-words">E-Mail: info@schoene-aussicht.de</p>
+                </address>
+                <p class="mt-2 text-xs sm:text-sm break-words">{t.privacy.section3.responsibleParty.note}</p>
+              </div>
+
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section3.retentionPeriod.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section3.retentionPeriod.text}</p>
+              </div>
+
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section3.legalBasis.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section3.legalBasis.text}</p>
+              </div>
+
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section3.dataTransferUSA.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section3.dataTransferUSA.text}</p>
+              </div>
+
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section3.withdrawalOfConsent.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section3.withdrawalOfConsent.text}</p>
+              </div>
+
+              <div class="bg-gray-50 p-4 sm:p-6 rounded-sm">
+                <h3 class="font-bold mb-3 sm:mb-4 break-words">{t.privacy.section3.objectionRight.title}</h3>
+                <p class="text-[10px] sm:text-xs uppercase leading-tight opacity-70 mb-3 sm:mb-4 break-words">
+                  {t.privacy.section3.objectionRight.text}
+                </p>
+                <p class="text-xs sm:text-sm italic break-words">{t.privacy.section3.objectionRight.note}</p>
+              </div>
+
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section3.complaintRight.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section3.complaintRight.text}</p>
+              </div>
+
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section3.dataPortability.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section3.dataPortability.text}</p>
+              </div>
+
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section3.accessRectificationErasure.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section3.accessRectificationErasure.text}</p>
+              </div>
+
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section3.restrictionOfProcessing.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section3.restrictionOfProcessing.text}</p>
+                <ul class="list-disc pl-4 sm:pl-5 mt-2 space-y-1">
+                  {t.privacy.section3.restrictionOfProcessing.cases.map((item) => (
+                    <li class="text-sm sm:text-base break-words">{item}</li>
+                  ))}
+                </ul>
+              </div>
+
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section3.sslTls.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section3.sslTls.text}</p>
+              </div>
+
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section3.objectionToAdvertisingEmails.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section3.objectionToAdvertisingEmails.text}</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="reveal-up">
+            <h2 class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 border-b border-gray-200 pb-2 break-words">{t.privacy.section4.title}</h2>
+            <div class="space-y-4 sm:space-y-6 opacity-90 leading-relaxed">
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section4.cookies.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section4.cookies.text1}</p>
+                <p class="mt-2 text-sm sm:text-base break-words">{t.privacy.section4.cookies.text2}</p>
+                <p class="mt-2 text-sm sm:text-base break-words">{t.privacy.section4.cookies.text3}</p>
+                <p class="mt-2 text-sm sm:text-base break-words">{t.privacy.section4.cookies.text4}</p>
+                <p class="mt-2 text-sm sm:text-base break-words">{t.privacy.section4.cookies.text5}</p>
+              </div>
+
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section4.usercentrics.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section4.usercentrics.text1}</p>
+                <p class="mt-2 text-sm sm:text-base break-words">{t.privacy.section4.usercentrics.text2}</p>
+                <ul class="list-disc pl-4 sm:pl-5 mt-2 space-y-1">
+                  {t.privacy.section4.usercentrics.transferredData.map((item) => (
+                    <li class="text-sm sm:text-base break-words">{item}</li>
+                  ))}
+                </ul>
+                <p class="mt-2 text-sm sm:text-base break-words">{t.privacy.section4.usercentrics.text3}</p>
+                <p class="mt-2 text-sm sm:text-base break-words">{t.privacy.section4.usercentrics.text4}</p>
+                <p class="mt-2 text-sm sm:text-base break-words">{t.privacy.section4.usercentrics.text5}</p>
+              </div>
+
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section4.contactForm.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section4.contactForm.text1}</p>
+                <p class="mt-2 text-sm sm:text-base break-words">{t.privacy.section4.contactForm.text2}</p>
+                <p class="mt-2 text-sm sm:text-base break-words">{t.privacy.section4.contactForm.text3}</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="reveal-up">
+            <h2 class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 border-b border-gray-200 pb-2 break-words">{t.privacy.section5.title}</h2>
+            <div class="space-y-3 sm:space-y-4 opacity-90 leading-relaxed">
+              <p class="text-sm sm:text-base break-words">{t.privacy.section5.googleAnalytics.text1}</p>
+              <p class="text-sm sm:text-base break-words">{t.privacy.section5.googleAnalytics.text2}</p>
+              <p class="text-sm sm:text-base break-words">{t.privacy.section5.googleAnalytics.text3}</p>
+              <p class="text-sm sm:text-base break-words">{t.privacy.section5.googleAnalytics.text4}</p>
+              <p class="text-sm sm:text-base break-words">{t.privacy.section5.googleAnalytics.text5}</p>
+              <p class="text-sm sm:text-base break-words">{t.privacy.section5.googleAnalytics.text6}</p>
+              <p class="text-sm sm:text-base break-words">{t.privacy.section5.googleAnalytics.text7}</p>
+              <p class="text-sm sm:text-base break-words">{t.privacy.section5.googleAnalytics.text8}</p>
+            </div>
+          </section>
+
+          <section class="reveal-up">
+            <h2 class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 border-b border-gray-200 pb-2 break-words">{t.privacy.section6.title}</h2>
+            <div class="space-y-4 sm:space-y-6 opacity-90 leading-relaxed">
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section6.googleFonts.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section6.googleFonts.text}</p>
+              </div>
+              <div>
+                <h3 class="font-bold text-base sm:text-lg mb-2 break-words">{t.privacy.section6.googleMaps.title}</h3>
+                <p class="text-sm sm:text-base break-words">{t.privacy.section6.googleMaps.text}</p>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </Container>
+  </main>
+</Layout>
+
+<script>
+  const initReveals = () => {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('active');
+      });
+    }, { threshold: 0.05 });
+
+    document.querySelectorAll('.reveal-up').forEach(el => observer.observe(el));
+  }
+
+  initReveals();
+  document.addEventListener('astro:after-swap', initReveals);
+</script>
+
+<style is:global>
+  .font-body { font-family: 'Lato', sans-serif; }
+  .font-title { font-family: 'Alumni Sans SC', sans-serif; }
+
+  .reveal-up {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.7s ease-out;
+  }
+  .reveal-up.active {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  main a {
+    color: #E4A464;
+    text-decoration: underline;
+    transition: opacity 0.2s;
+    word-break: break-all;
+  }
+  main a:hover { opacity: 0.7; }
+
+  p, li, address, h1, h2, h3 {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    -webkit-hyphens: auto;
+    hyphens: auto;
+  }
+
+  ul, ol {
+    padding-left: 1.25rem;
+  }
+
+  @media (max-width: 640px) {
+    ul, ol {
+      padding-left: 1rem;
+    }
+  }
+</style>

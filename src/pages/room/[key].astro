@@ -1,0 +1,240 @@
+---
+import { roomsConfig } from '../../data/rooms.config';
+
+export async function getStaticPaths() {
+  return roomsConfig.map((r: { key: string }) => ({
+    params: { key: r.key }
+  }));
+}
+
+
+import Layout from "../../layouts/Layout.astro";
+import { getLangFromCookies } from "../../utils/lang";
+import { getRoomByKey, getRoomsData } from "../../data/rooms";
+import Container from '../../components/Container.astro';
+import RoomCard from "../../components/RoomCard.astro";
+import { Swiper, SwiperWrapper, SwiperSlide } from "astro-swiper";
+
+import de from '../../i18n/de.json';
+import en from '../../i18n/en.json';
+import Hero from "../../components/Hero.astro";
+
+
+
+const { key } = Astro.params;
+const lang = getLangFromCookies(Astro);
+const t = lang === 'de' ? de : en;
+
+const room = getRoomByKey(key!, lang);
+
+if (!room) {
+  return Astro.redirect("/404");
+}
+
+const bgImages = import.meta.glob<{ default: ImageMetadata }>('../../assets/images/*-bg.jpg');
+const bgPath = `../../assets/images/${key}-bg.jpg`;
+const Background = bgImages[bgPath] ? (await bgImages[bgPath]()).default : null;
+
+const allImages = import.meta.glob<{ default: ImageMetadata }>('../../assets/images/*.{jpg,jpeg,png,webp}');
+const iconFiles = import.meta.glob<{ default: ImageMetadata }>('../../assets/images/*.svg');
+
+const pricePrefix = lang === 'de' ? 'ab' : 'from';
+const priceSuffix = lang === 'de' ? '€ / Tag' : '€ / Day';
+const priceOnRequest = lang === 'de' ? 'Preise auf Anfrage / Tag' : 'Prices on request / Day';
+const receptionLabel = lang === 'de' ? 'Rezeption' : 'Reception';
+const otherRoomsTitle = lang === 'de' ? 'ANDERE ZIMMER' : 'OTHER ROOMS';
+
+const allAmenities = [
+  { key: 'mini_bar', label: t.zimmer.amenities.mini_bar, icon: 'mini_bar' },
+  { key: 'bathtub', label: t.zimmer.amenities.bathtub, icon: 'bathtub' },
+  { key: 'coffee_maker', label: t.zimmer.amenities.coffee_maker, icon: 'coffee_maker' },
+  { key: 'hair_dryer', label: t.zimmer.amenities.hair_dryer, icon: 'hair_dryer' },
+  { key: 'laundry_service', label: t.zimmer.amenities.laundry_service, icon: 'laundry_service' },
+  { key: 'widescreen_tv', label: t.zimmer.amenities.tv, icon: 'widescreen_tv' },
+];
+
+const activeAmenities = allAmenities.filter(amenity => room.features[amenity.key as keyof typeof room.features]);
+
+const holidayCheckPath = '../../assets/images/holiday-check.svg';
+const HolidayCheck = iconFiles[holidayCheckPath] ? (await iconFiles[holidayCheckPath]()).default : null;
+
+const allRooms = getRoomsData(lang);
+const otherRooms = allRooms
+  .filter(r => r.key !== key)
+  .slice(0, 3);
+
+const truncateWords = (text: string, maxWords: number) => {
+  const words = text.split(' ');
+  if (words.length > maxWords) {
+    return words.slice(0, maxWords).join(' ') + '...';
+  }
+  return text;
+};
+---
+
+<Layout>
+  <Hero title={room.title} backgroundSrc={Background?.src} />
+
+  <Container>
+    <div class="py-20 md:py-[150px] flex justify-center w-full">
+      <div class="reveal-container flex flex-wrap justify-center gap-x-6 md:gap-x-[50px] gap-y-6 w-full">
+        {activeAmenities.map(async (item, i) => {
+          const iconPath = `../../assets/images/${item.icon}.svg`;
+          const Icon = iconFiles[iconPath] ? (await iconFiles[iconPath]()).default : null;
+          const delay = 700 + (i * 100);
+          return (
+            <div 
+              class="reveal-item flex flex-col items-center justify-center border border-[#ccc] rounded-[4px] w-[130px] md:w-[140px] h-[90px] md:h-[100px] shrink-0 cursor-pointer transition-all duration-500 hover:border-[#323232] hover:bg-gray-50/50 group"
+              style={`transition-delay: ${delay}ms`}
+            >
+              <div class="h-[25px] md:h-[30px] flex items-center justify-center mt-2">
+                {Icon && <img src={Icon.src} alt={item.label} class="h-full w-auto object-contain grayscale opacity-80 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-300" />}
+              </div>
+              <span class="font-body text-[#323232] text-[11px] md:text-[13px] font-bold tracking-tight py-2 md:py-[10px] transition-colors duration-300 uppercase">{item.label}</span>
+            </div>
+          )
+        })}
+      </div>
+    </div>
+  </Container>
+
+  {room.images && room.images.length > 0 && (
+    <section class="pb-[80px] overflow-hidden reveal-container">
+      <Container>
+        <div class="w-full max-w-[1400px] mx-auto reveal-item transition-all duration-700 px-4 md:px-0">
+          <Swiper options={{ loop: true, autoplay: { delay: 5000, disableOnInteraction: false }, pagination: { el: ".custom-pagination", clickable: true } }}>
+            <SwiperWrapper>
+              {room.images.map(async (imgName) => {
+                const imgPath = `../../assets/images/${imgName}`;
+                const ImageAsset = allImages[imgPath] ? (await allImages[imgPath]()).default : null;
+                return ImageAsset ? (
+                  <SwiperSlide>
+                    <div class="w-full aspect-video md:aspect-[21/9] max-h-[700px] overflow-hidden">
+                      <img src={ImageAsset.src} alt={room.title} class="w-full h-full object-cover rounded-[4px]" />
+                    </div>
+                  </SwiperSlide>
+                ) : null;
+              })}
+            </SwiperWrapper>
+          </Swiper>
+          <div class="custom-pagination mt-12"></div>
+        </div>
+      </Container>
+    </section>
+  )}
+
+  <section class="pb-20 md:pb-[150px]">
+    <Container>
+      <div class="max-w-[1400px] mx-auto flex flex-col text-left px-4 md:px-0">
+        <div class="reveal-container flex flex-col md:flex-row justify-between items-start md:items-center w-full mb-12 gap-6">
+          <div class="reveal-item font-body text-[#323232] text-[18px] md:text-[20px] font-bold uppercase tracking-wide">
+            {room.price ? `${pricePrefix} ${room.price} ${priceSuffix}` : priceOnRequest}
+          </div>
+          {HolidayCheck && (
+            <a href="#" target="_blank" rel="noopener noreferrer" class="reveal-item block w-[100px] md:w-[120px] transition-opacity hover:opacity-80">
+              <img src={HolidayCheck.src} alt="HolidayCheck" class="w-full h-auto" />
+            </a>
+          )}
+        </div>
+
+        <div class="reveal-container max-w-[1400px] mb-20 text-[#323232]">
+          <p class="reveal-item font-body opacity-90 text-[16px] md:text-[18px] leading-[1.8] whitespace-pre-line mb-8">
+            {room.description}
+          </p>
+          <div class="reveal-item font-body text-[18px] font-bold border-l-4 border-[#E4A464] pl-4">
+            {receptionLabel}: +49 (0)69 333 222 33
+          </div>
+        </div>
+
+        <div class="space-y-12 md:space-y-16 reveal-container">
+          {t.testimonials.map((testimonial, i) => (
+            <div class="reveal-item flex flex-col" style={`transition-delay: ${i * 200}ms`}>
+              <h3 class="font-title text-[#323232]/80 text-[24px] md:text-[30px] font-bold uppercase mb-4 tracking-wider">
+                {testimonial.title}
+              </h3>
+              <p class="font-body text-[#323232] text-[15px] md:text-[16px] leading-relaxed mb-4 italic">
+                "{testimonial.text}"
+              </p>
+              <span class="font-body text-[#E4A464] text-[14px] font-bold uppercase tracking-widest">
+                {testimonial.author}
+              </span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <section class="pb-20 md:pb-[150px] border-t border-[#eee] pt-20 md:pt-[100px]">
+    <Container>
+      <div class="max-w-[1400px] mx-auto reveal-container px-4 md:px-0 text-center md:text-left">
+        <h2 class="reveal-item font-title text-[#323232] text-[32px] md:text-[40px] font-bold uppercase mb-12 md:mb-[60px] tracking-widest">
+          {otherRoomsTitle}
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-12">
+          {otherRooms.map((roomItem, i) => (
+            <div class="reveal-item" style={`transition-delay: ${i * 150}ms`}>
+              <RoomCard 
+                title={roomItem.title}
+                description={truncateWords(roomItem.description, 18)}
+                price={roomItem.price?.toString()}
+                image={roomItem.image}
+                link={`/room/${roomItem.key}`}
+                linkText={lang === 'de' ? 'MEHR DETAILS' : 'MORE DETAILS'}
+                pricePrefix={pricePrefix}
+                priceSuffix={priceSuffix}
+              />
+            </div>
+          ))}
+        </div>
+      </div>
+    </Container>
+  </section>
+</Layout>
+
+<script>
+  const observerOptions = {
+    root: null,
+    rootMargin: '0px',
+    threshold: 0.1
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('active');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, observerOptions);
+
+  document.querySelectorAll('.reveal-container').forEach(container => {
+    observer.observe(container);
+  });
+</script>
+
+<style is:global>
+  @keyframes fadeInLetter { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+  
+  .animate-letter { animation: fadeInLetter 0.4s ease forwards; will-change: transform, opacity; }
+  
+  .font-body { font-family: 'Lato', sans-serif; }
+  .font-title { font-family: 'Alumni Sans SC', sans-serif; }
+  
+  .reveal-item {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform, opacity;
+  }
+
+  .reveal-container.active .reveal-item {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .custom-pagination { display: flex !important; justify-content: center !important; align-items: center; gap: 10px; width: 100% !important; position: relative !important; }
+  .custom-pagination .swiper-pagination-bullet { width: 10px; height: 10px; background-color: #323232; opacity: 0.2; border-radius: 50%; transition: all 0.3s ease; cursor: pointer; }
+  .custom-pagination .swiper-pagination-bullet-active { background-color: #E4A464; opacity: 1; width: 25px; border-radius: 5px; }
+  .swiper-slide { height: auto !important; display: flex; align-items: center; justify-content: center; }
+</style>

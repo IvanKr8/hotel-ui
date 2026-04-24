@@ -1,0 +1,18 @@
+@import "swiper/css";
+@import "swiper/css/navigation";
+@import "swiper/css/pagination";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.hero-snap {
+  scroll-snap-align: start;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  white-space: pre-line;
+}
+
+html:has(.hero-snap:target) {
+  scroll-snap-type: y mandatory;
+}

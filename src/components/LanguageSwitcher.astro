@@ -1,0 +1,74 @@
+<div class="flex border border-[#E4A464] p-[3px] md:p-[4px] shadow-[2px_2px_5px_rgba(0,0,0,0.1)] gap-1 md:gap-1.5 language-switcher-container h-[36px] lg:h-[42px] xl:h-[48px] items-center transition-all duration-300 flex-shrink-0">
+  <button 
+    class="px-[6px] md:px-[10px] h-full transition-all font-medium font-sans cursor-pointer lang-btn btn-de text-[10px] md:text-xs xl:text-sm flex items-center justify-center"
+    data-lang="de"
+  >
+    DE
+  </button>
+  <button 
+    class="px-[6px] md:px-[10px] h-full transition-all font-medium font-sans cursor-pointer lang-btn btn-en text-[10px] md:text-xs xl:text-sm flex items-center justify-center"
+    data-lang="en"
+  >
+    EN
+  </button>
+</div>
+
+<style>
+  .lang-btn {
+    color: white;
+    border-radius: 1px;
+    white-space: nowrap;
+    min-width: 32px;
+  }
+
+  @media (min-width: 768px) {
+    .lang-btn {
+      min-width: 40px;
+    }
+  }
+
+  :global(#sticky-header) .lang-btn {
+    color: #323232;
+  }
+
+  .lang-btn.active {
+    background-color: #E4A464 !important;
+    color: white !important;
+  }
+</style>
+
+<script>
+  function setupLanguageSwitchers() {
+    const containers = document.querySelectorAll('.language-switcher-container');
+    
+    const cookieLang = document.cookie
+      .split('; ')
+      .find(row => row.startsWith('lang='))
+      ?.split('=')[1] || 'de';
+
+    containers.forEach(container => {
+      const btnDe = container.querySelector('.btn-de');
+      const btnEn = container.querySelector('.btn-en');
+
+      if (cookieLang === 'en') {
+        btnEn?.classList.add('active');
+        btnDe?.classList.remove('active');
+      } else {
+        btnDe?.classList.add('active');
+        btnEn?.classList.remove('active');
+      }
+
+      container.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const target = e.currentTarget as HTMLElement;
+          const lang = target.getAttribute('data-lang');
+          document.cookie = `lang=${lang}; path=/; max-age=${60 * 60 * 24 * 365}`;
+          window.location.reload();
+        });
+      });
+    });
+  }
+
+  setupLanguageSwitchers();
+  document.addEventListener('astro:after-swap', setupLanguageSwitchers);
+</script>

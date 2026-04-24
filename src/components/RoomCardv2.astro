@@ -1,0 +1,64 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  price?: string;
+  buttonText?: string;
+  image: string;
+  link?: string;
+  pricePrefix?: string;
+  priceSuffix?: string;
+}
+
+const { 
+  title, 
+  description, 
+  price, 
+  image, 
+  link = "#",
+  buttonText = "Mehr Info",
+  pricePrefix = "ab",
+  priceSuffix = "€ / Tag"
+} = Astro.props;
+---
+
+<div class="flex flex-col group h-full">
+  <div class="aspect-[16/10] overflow-hidden mb-6 rounded-[2px]">
+    <img 
+      src={image} 
+      alt={title} 
+      class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+    />
+  </div>
+
+  <h3 class="font-title text-[20px] md:text-[26px] uppercase tracking-[0.05em] text-[#323232] mb-3 leading-tight font-thin">
+    {title}
+  </h3>
+
+  <p class="font-body text-[15px] leading-[1.5] text-[#323232]/50 mb-6 flex-grow">
+    {description}
+  </p>
+
+  {price && (
+    <div class="font-body font-bold text-[16px] text-[#323232] mb-5">
+      {pricePrefix} {price} {priceSuffix}
+    </div>
+  )}
+
+  <a 
+    href={link} 
+    class="font-title text-[16px] font-black uppercase tracking-[0.18em] text-[#E4A464] hover:text-[#323232] transition-colors duration-300 inline-block"
+  >
+    {buttonText}
+  </a>
+</div>
+
+<style>
+  .font-title {
+    font-family: 'Alumni Sans SC', sans-serif;
+    font-weight: 700;
+  }
+  .font-body {
+    font-family: 'Lato', sans-serif;
+  }
+</style>

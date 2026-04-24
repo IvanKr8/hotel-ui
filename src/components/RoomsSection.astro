@@ -1,0 +1,57 @@
+---
+import Container from "./Container.astro";
+import RoomCard from "./RoomCard.astro";
+import MainButton from "./MainButton.astro";
+
+interface Room {
+  image: string;
+  title: string;
+  description: string;
+  link?: string;
+  linkText?: string;
+  extraText?: string;
+}
+
+interface Button {
+  href: string;
+  text: string;
+}
+
+interface Props {
+  rooms: Room[];
+  button?: Button;
+}
+
+const { rooms = [], button } = Astro.props as Props;
+---
+
+<Container as="section" class="py-20 lg:py-32 overflow-hidden">
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-14 md:gap-8 lg:gap-12 items-stretch reveal-container">
+    {rooms.map((r) => (
+      <RoomCard {...r} />
+    ))}
+  </div>
+  
+  {button && (
+    <div class="reveal-container">
+      <MainButton {...button} />
+    </div>
+  )}
+</Container>
+
+<style is:global>
+  .anim-room-card {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .reveal-container.visible .anim-room-card {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .reveal-container.visible .anim-room-card:nth-child(1) { transition-delay: 0.1s; }
+  .reveal-container.visible .anim-room-card:nth-child(2) { transition-delay: 0.3s; }
+  .reveal-container.visible .anim-room-card:nth-child(3) { transition-delay: 0.5s; }
+</style>

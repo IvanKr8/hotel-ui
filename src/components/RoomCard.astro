@@ -1,0 +1,32 @@
+---
+const { image, title, description, link, linkText } = Astro.props;
+---
+
+<div class="anim-room-card flex flex-col h-full group bg-white">
+  <div class="relative aspect-[4/3] overflow-hidden rounded-[2px] mb-6 shadow-sm">
+    <img 
+      src={image} 
+      alt={title} 
+      class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+    />
+  </div>
+
+  <div class="flex flex-col flex-grow text-left px-1">
+    <h3 class="font-title text-[26px] md:text-[22px] lg:text-[24px] uppercase leading-tight text-[#323232] mb-3">
+      {title}
+    </h3>
+    
+    <p class="font-body text-[17px] md:text-[15px] text-[#323232]/80 leading-relaxed mb-6 line-clamp-3 overflow-hidden">
+      {description}
+    </p>
+    
+    {link && (
+      <a href={link} class="mt-auto inline-flex items-center text-[#E4A464] font-bold uppercase tracking-[0.2em] text-[12px] hover:text-[#323232] transition-all duration-300">
+        {linkText}
+        <svg class="w-4 h-4 ml-2 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+        </svg>
+      </a>
+    )}
+  </div>
+</div>

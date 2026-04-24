@@ -1,0 +1,147 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Background from "../assets/images/background-zimmer.jpg";
+import Container from '../components/Container.astro';
+import RoomCard from '../components/RoomCardv2.astro';
+import { getRoomsData } from '../data/rooms';
+
+import breakfast from "../assets/images/breakfast.svg";
+import wifi from "../assets/images/wifi.svg";
+import tv from "../assets/images/tv.svg";
+import key from "../assets/images/key.svg";
+import shower from "../assets/images/shower.svg";
+
+import { getLangFromCookies } from '../utils/lang.ts';
+import de from '../i18n/de.json';
+import en from '../i18n/en.json';
+import Hero from '../components/Hero.astro';
+
+const lang = getLangFromCookies(Astro);
+const t = lang === 'de' ? de : en;
+const rooms = getRoomsData(lang);
+
+const amenities = [
+  { icon: breakfast.src, label: t.zimmer.amenities.breakfast },
+  { icon: wifi.src, label: t.zimmer.amenities.wifi },
+  { icon: tv.src, label: t.zimmer.amenities.tv },
+  { icon: key.src, label: t.zimmer.amenities.key },
+  { icon: shower.src, label: t.zimmer.amenities.shower }
+];
+
+const truncateWords = (text: string, maxWords: number) => {
+  const words = text.split(/\s+/);
+  if (words.length <= maxWords) return text;
+  return words.slice(0, maxWords).join(" ") + "...";
+};
+
+const pricePrefix = lang === 'de' ? 'ab' : 'from';
+const priceSuffix = lang === 'de' ? '€ / Tag' : '€ / Day';
+---
+
+<Layout>
+  <Hero title={t.zimmer.title} backgroundSrc={Background.src} />
+
+  <Container>
+    <div class="mt-16 md:mt-32 max-w-4xl mx-auto">
+      <div class="font-body text-[17px] md:text-[22px] leading-relaxed text-[#323232] text-balance">
+        {t.zimmer.description.split(" ").map((word, i) => (
+          <span
+            class="inline-block opacity-0 animate-letter"
+            style={`animation-delay: ${0.8 + i * 0.01}s`}
+          >
+            {word}&nbsp;
+          </span>
+        ))}
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16 mt-20 mb-32 px-4 md:px-0">
+      {rooms.map((room, i) => (
+        <div class="room-item" style={`transition-delay: ${i * 100}ms`}>
+          <RoomCard 
+            title={room.title}
+            description={truncateWords(room.description, 25)}
+            price={room.price ? String(room.price) : undefined}
+            buttonText={room.buttonText}
+            image={room.image}
+            link={`/room/${room.key}`}
+            pricePrefix={pricePrefix}
+            priceSuffix={priceSuffix}
+          />
+        </div>
+      ))}
+    </div>
+
+    <section class="mb-32 text-center">
+      <div class="amenities-header mb-16">
+        <h2 class="font-title text-[28px] md:text-[42px] uppercase tracking-wider text-[#323232] mb-6">
+          {t.zimmer.amenitiesTitle}
+        </h2>
+        <p class="font-body text-[15px] text-[#888] max-w-2xl mx-auto leading-relaxed">
+          {t.zimmer.amenitiesText}
+        </p>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-x-10 gap-y-12 max-w-5xl mx-auto">
+        {amenities.map((item, i) => (
+          <div
+            class="amenity-item flex flex-col items-center group min-w-[120px]"
+            style={`transition-delay: ${i * 100}ms`}
+          >
+            <div class="h-12 md:h-16 flex items-center justify-center mb-4">
+              <img 
+                src={item.icon} 
+                alt={item.label} 
+                class="w-auto h-full opacity-70 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500"
+              />
+            </div>
+            <span class="font-title text-[14px] md:text-[16px] tracking-widest text-[#323232] uppercase whitespace-nowrap">
+              {item.label}
+            </span>
+          </div>
+        ))}
+      </div>
+    </section>
+  </Container>
+</Layout>
+
+<style is:global>
+  * {
+    word-break: normal !important;
+    overflow-wrap: break-word;
+  }
+
+  .room-item, .amenity-item, .amenities-header {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .visible {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+  }
+
+  @keyframes fadeInLetter {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .animate-letter {
+    animation: fadeInLetter 0.5s ease-out forwards;
+  }
+</style>
+
+<script is:inline>
+  const observerOptions = { threshold: 0.1 };
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, observerOptions);
+
+  document.querySelectorAll('.room-item, .amenity-item, .amenities-header')
+    .forEach(el => observer.observe(el));
+</script>

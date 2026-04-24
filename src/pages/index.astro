@@ -217,7 +217,8 @@ const rooms = getRoomsData(lang);
     <Container class="relative z-10">
       <div class="text-center overflow-hidden">
         <h2 class="font-title text-[40px] md:text-[60px] lg:text-[70px] font-bold uppercase text-white leading-[1.2] tracking-wide whitespace-nowrap anim-promo-text">
-          RESTAURANT SCHÖNE AUSSICHT
+          RESTAURANT<br class="md:hidden" />
+          SCHÖNE AUSSICHT
         </h2>
       </div>
     </Container>
@@ -283,7 +284,7 @@ const rooms = getRoomsData(lang);
 
     const scrollTo = (el: Element | null) => {
       if (!el) return;
-      el.scrollIntoView({ behavior: 'smooth' });
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
     };
 
     const arrow = document.querySelector('.arrow-container .animate-bounce');
@@ -292,28 +293,32 @@ const rooms = getRoomsData(lang);
     }
 
     let isScrolling = false;
+    let lastScrollTime = 0;
+
+    const isAtVeryTop = () => window.scrollY <= 5;
 
     window.addEventListener('wheel', (e) => {
       const isDown = e.deltaY > 0;
-      const isTop = window.scrollY < hero.offsetHeight * 0.8;
 
-      if (isTop && isDown) {
-        e.preventDefault();
+      if (!isAtVeryTop() || !isDown) return;
 
-        if (isScrolling) return;
-        isScrolling = true;
+      const now = Date.now();
 
-        scrollTo(next);
-
-        setTimeout(() => {
-          isScrolling = false;
-        }, 700);
+      // 🔥 защита от "дёргания"
+      if (isScrolling || now - lastScrollTime < 1000) {
+        return;
       }
 
-      if (window.scrollY < 50 && !isDown) {
-        e.preventDefault();
-        scrollTo(hero);
-      }
+      e.preventDefault();
+
+      isScrolling = true;
+      lastScrollTime = now;
+
+      scrollTo(next);
+
+      setTimeout(() => {
+        isScrolling = false;
+      }, 1100); // чуть больше чем smooth scroll
     }, { passive: false });
 
     let startY = 0;
@@ -324,10 +329,6 @@ const rooms = getRoomsData(lang);
       touchActive = true;
     }, { passive: true });
 
-    window.addEventListener('touchmove', () => {
-      touchActive = true;
-    }, { passive: true });
-
     window.addEventListener('touchend', (e) => {
       if (!touchActive) return;
 
@@ -335,11 +336,27 @@ const rooms = getRoomsData(lang);
       const diff = startY - endY;
 
       const isSwipeUp = diff > 60;
-      const isTop = window.scrollY < hero.offsetHeight * 0.8;
 
-      if (isSwipeUp && isTop) {
-        scrollTo(next);
+      if (!isAtVeryTop() || !isSwipeUp) {
+        touchActive = false;
+        return;
       }
+
+      const now = Date.now();
+
+      if (isScrolling || now - lastScrollTime < 1000) {
+        touchActive = false;
+        return;
+      }
+
+      isScrolling = true;
+      lastScrollTime = now;
+
+      scrollTo(next);
+
+      setTimeout(() => {
+        isScrolling = false;
+      }, 1100);
 
       touchActive = false;
     }, { passive: true });
